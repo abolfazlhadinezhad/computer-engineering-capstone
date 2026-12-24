@@ -19,7 +19,7 @@ The student selected **Intelligent Network Behavior Monitoring & Anomaly Detecti
 
 ## Next discussion
 
-Describe the inputs, detection method and outputs of the current network intrusion detection system (NIDS) coursework. Identify one distinct problem for the capstone before choosing a technical approach.
+Review the [problem draft](problem.md). Decide whether a teaching lab with known device roles is the right setting for comparing individual and group behavior.
 
 ## Verification
 
