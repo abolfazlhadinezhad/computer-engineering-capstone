@@ -4,6 +4,12 @@
 
 **Current phase** | Problem definition. The research question, dataset, architecture and technology stack are open.
 
+## Project records
+
+- [Brief, scope and visual workflow](docs/scope.md) (proposal) · [Editable source](docs/visuals/scope.svg) · [Preview](docs/visuals/scope.png)
+
+Index each plan, flowchart, wireframe, interface design and architecture decision here as it is developed. Keep the written rationale, editable source and rendered image together. Add a design board link when available and approved for sharing.
+
 ## Start here
 
 - Read the [project status](docs/status.md) for the next discussion and outstanding questions.

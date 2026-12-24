@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580">
+<title>Network monitoring scope and review workflow</title>
+<rect width="1000" height="580" fill="#102536"/>
+<text x="40" y="42" font-family="Arial" font-weight="700" font-size="15" fill="#64e3c2">01    /    PRODUCT SCOPE / SMALL BUSINESS NETWORKS     •     DRAFT</text>
+<text x="40" y="95" font-family="Arial" font-weight="700" font-size="36" fill="#ffffff">From device activity to a review decision</text>
+<g id="step-1"><rect x="40" y="138" width="210" height="164" rx="14" fill="#f1f7f9"/>
+<text x="58" y="172" font-family="Arial" font-weight="700" font-size="15" fill="#097368">01</text>
+<text x="58" y="210" font-family="Arial" font-weight="700" font-size="24" fill="#112938">Observe</text>
+<text x="58" y="248" font-family="Arial" font-weight="400" font-size="18" fill="#284759">Live or replayed</text>
+<text x="58" y="272" font-family="Arial" font-weight="400" font-size="18" fill="#284759">flow summaries</text>
+</g>
+<path d="M255 220h14m-6 -6l6 6 -6 6" stroke="#98efcf" fill="none" stroke-width="2"/>
+<g id="step-2"><rect x="275" y="138" width="210" height="164" rx="14" fill="#f1f7f9"/>
+<text x="293" y="172" font-family="Arial" font-weight="700" font-size="15" fill="#097368">02</text>
+<text x="293" y="210" font-family="Arial" font-weight="700" font-size="24" fill="#112938">Organize</text>
+<text x="293" y="248" font-family="Arial" font-weight="400" font-size="18" fill="#284759">Device roles</text>
+<text x="293" y="272" font-family="Arial" font-weight="400" font-size="18" fill="#284759">and last seen</text>
+</g>
+<path d="M490 220h14m-6 -6l6 6 -6 6" stroke="#98efcf" fill="none" stroke-width="2"/>
+<g id="step-3"><rect x="510" y="138" width="210" height="164" rx="14" fill="#f1f7f9"/>
+<text x="528" y="172" font-family="Arial" font-weight="700" font-size="15" fill="#097368">03</text>
+<text x="528" y="210" font-family="Arial" font-weight="700" font-size="24" fill="#112938">Compare</text>
+<text x="528" y="248" font-family="Arial" font-weight="400" font-size="18" fill="#284759">Typical range</text>
+<text x="528" y="272" font-family="Arial" font-weight="400" font-size="18" fill="#284759">vs. new activity</text>
+</g>
+<path d="M725 220h14m-6 -6l6 6 -6 6" stroke="#98efcf" fill="none" stroke-width="2"/>
+<g id="step-4"><rect x="745" y="138" width="210" height="164" rx="14" fill="#98efcf"/>
+<text x="763" y="172" font-family="Arial" font-weight="700" font-size="15" fill="#097368">04</text>
+<text x="763" y="210" font-family="Arial" font-weight="700" font-size="24" fill="#112938">Review</text>
+<text x="763" y="248" font-family="Arial" font-weight="400" font-size="18" fill="#284759">Record a verdict</text>
+<text x="763" y="272" font-family="Arial" font-weight="400" font-size="18" fill="#284759">and evidence</text>
+</g>
+<path d="M615 302v38H365m8 -6l-8 6 8 6" stroke="#64e3c2" stroke-width="2" fill="none"/>
+<text x="40" y="346" font-family="Arial" font-weight="400" font-size="18" fill="#98efcf">Sparse history? Show uncertainty.</text>
+<text x="40" y="402" font-family="Arial" font-weight="700" font-size="16" fill="#64e3c2">RESEARCH QUESTION</text>
+<text x="40" y="435" font-family="Arial" font-weight="400" font-size="21" fill="#fff">Can peer context reduce false alerts while preserving incident recall?</text>
+<path d="M40 468H955" stroke="#426074"/>
+<text x="40" y="507" font-family="Arial" font-weight="700" font-size="16" fill="#ffba92">OUTSIDE THE CAPSTONE</text>
+<text x="40" y="540" font-family="Arial" font-weight="400" font-size="19" fill="#fff">Payload inspection     /     Automatic blocking     /     Router configuration     /     Native apps</text>
+</svg>

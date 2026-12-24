@@ -25,7 +25,7 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-Propose the essential [management tasks](problem.md) for a small or medium business and identify which can be tested within the full project budget.
+Review the [scope proposal](scope.md) and check whether available data supports the peer comparison before committing to that experiment.
 
 ## Verification
 
