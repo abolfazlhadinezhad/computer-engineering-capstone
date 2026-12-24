@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="570" viewBox="0 0 1120 570">
+<title>Lab 02 | Agent recovery and sample timeline</title>
+<rect width="1120" height="570" fill="#102536"/>
+<text font-family="Arial" font-weight="700" x="44" y="50" font-size="16" fill="#98efcf">LAB 02    /    ZABBIX 8.0.1     +     PASSIVE CHECK</text>
+<text font-family="Arial" font-weight="700" x="44" y="105" font-size="38" fill="#ffffff">From a local check to recorded evidence</text>
+<rect x="44" y="150" width="234" height="121" rx="12" fill="#f1f7f9"/>
+<text font-family="Arial" font-weight="700" x="61" y="186" font-size="23" fill="#102536">Agent</text>
+<text font-family="Arial" font-weight="400" x="61" y="221" font-size="18" fill="#224659">127.0.0.1:10050</text>
+<text font-family="Arial" font-weight="400" x="61" y="248" font-size="17" fill="#224659">Returns 1</text>
+<path d="M282 210h21m-7 -7l7 7 -7 7" stroke="#98efcf" stroke-width="2" fill="none"/><rect x="308" y="150" width="234" height="121" rx="12" fill="#f1f7f9"/>
+<text font-family="Arial" font-weight="700" x="325" y="186" font-size="23" fill="#102536">Server</text>
+<text font-family="Arial" font-weight="400" x="325" y="221" font-size="18" fill="#224659">Polls agent.ping</text>
+<text font-family="Arial" font-weight="400" x="325" y="248" font-size="17" fill="#224659">Item 42237</text>
+<path d="M546 210h21m-7 -7l7 7 -7 7" stroke="#98efcf" stroke-width="2" fill="none"/><rect x="572" y="150" width="234" height="121" rx="12" fill="#f1f7f9"/>
+<text font-family="Arial" font-weight="700" x="589" y="186" font-size="23" fill="#102536">PostgreSQL</text>
+<text font-family="Arial" font-weight="400" x="589" y="221" font-size="18" fill="#224659">history_uint</text>
+<text font-family="Arial" font-weight="400" x="589" y="248" font-size="17" fill="#224659">Value 1</text>
+<path d="M810 210h21m-7 -7l7 7 -7 7" stroke="#98efcf" stroke-width="2" fill="none"/><rect x="836" y="150" width="234" height="121" rx="12" fill="#98efcf"/>
+<text font-family="Arial" font-weight="700" x="853" y="186" font-size="23" fill="#102536">Latest data</text>
+<text font-family="Arial" font-weight="400" x="853" y="221" font-size="18" fill="#224659">Zabbix agent ping</text>
+<text font-family="Arial" font-weight="400" x="853" y="248" font-size="17" fill="#224659">Up (1)</text>
+<text font-family="Arial" font-weight="400" x="44" y="321" font-size="17" fill="#bdd2df">Response path shown above. The server initiates the request over shared container loopback.</text>
+<text font-family="Arial" font-weight="700" x="44" y="378" font-size="16" fill="#ffba92">24 DEC 2026    /    TEHRAN TIME    /    EVENT ORDER</text>
+<path d="M56 417H1050" stroke="#54859a" stroke-width="3"/><circle cx="56" cy="417" r="9" fill="#98efcf"/><text font-family="Arial" font-weight="700" x="44" y="465" font-size="24" fill="#98efcf">17:33:50</text>
+<text font-family="Arial" font-weight="400" x="44" y="503" font-size="19" fill="#f1f7f9">Agent started</text>
+<circle cx="320" cy="417" r="9" fill="#98efcf"/><text font-family="Arial" font-weight="700" x="308" y="465" font-size="24" fill="#98efcf">17:34:38</text>
+<text font-family="Arial" font-weight="400" x="308" y="503" font-size="19" fill="#f1f7f9">Interface available</text>
+<circle cx="584" cy="417" r="9" fill="#98efcf"/><text font-family="Arial" font-weight="700" x="572" y="465" font-size="24" fill="#98efcf">17:34:41</text>
+<text font-family="Arial" font-weight="400" x="572" y="503" font-size="19" fill="#f1f7f9">First stored ping</text>
+<circle cx="848" cy="417" r="9" fill="#98efcf"/><text font-family="Arial" font-weight="700" x="836" y="465" font-size="24" fill="#98efcf">17:35:26</text>
+<text font-family="Arial" font-weight="400" x="836" y="503" font-size="19" fill="#f1f7f9">Prior alert resolved</text>
+</svg>

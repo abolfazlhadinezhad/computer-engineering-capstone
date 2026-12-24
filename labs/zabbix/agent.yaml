@@ -1,0 +1,9 @@
+services:
+  agent:
+    image: zabbix/zabbix-agent:alpine-8.0.1
+    network_mode: service:server
+    environment:
+      ZBX_HOSTNAME: Zabbix server
+      ZBX_SERVER_HOST: 127.0.0.1
+      ZBX_LISTENIP: 127.0.0.1
+      ZBX_ACTIVE_ALLOW: "false"

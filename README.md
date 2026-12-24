@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Practical lab 02 · Trace a passive agent check](labs/zabbix/agent/README.md)
+
 - [Practical lab 01 · Zabbix setup and dashboard](labs/zabbix/README.md)
 
 - [Zabbix product review](docs/reviews/zabbix/README.md) · [Four diagrams and sources](docs/reviews/zabbix/boards.md)

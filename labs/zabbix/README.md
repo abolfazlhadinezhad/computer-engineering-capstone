@@ -69,4 +69,4 @@ docker compose exec -T db psql -U zabbix -Atc "SELECT count(*) FROM history_uint
 
 The check script verifies running services, port bindings, internal network, schema presence, binary version, login page and API version. The authenticated dashboard check is separate. To reproduce the diagram preview with PyMuPDF run `python -c "import pymupdf as p; d=p.open('topology.svg'); d[0].get_pixmap().save('topology.png')"`. Screenshots are from Chrome at 1440 × 950. Figma publication remains pending the connector quota.
 
-**Next experiment.** Introduce one isolated agent and verify one timestamped value in Latest data before defining any alert.
+Continue to [Lab 02](agent/README.md) for the agent overlay and the updated stop and start commands.

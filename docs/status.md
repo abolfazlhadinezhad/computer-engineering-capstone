@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 01](../labs/zabbix/README.md) verified the local Zabbix server and dashboard. Next, connect one isolated agent and verify one item. The [review boards](reviews/zabbix/boards.md) and lab visuals await Figma quota.
+[Lab 02](../labs/zabbix/agent/README.md) confirmed agent.ping in the database and UI. Next, inspect the default host and its group memberships. Review boards and lab visuals await Figma quota.
 
 ## Verification
 
-Run labs/zabbix/verify.ps1 with the lab running. Repeat the authenticated dashboard check separately. The default agent is unavailable at this stage.
+From labs/zabbix run verify.ps1 and verify-agent.ps1. Both passed. The passive check succeeded while some template items remain unsupported.
