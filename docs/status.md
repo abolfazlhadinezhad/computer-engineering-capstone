@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 02](../labs/zabbix/agent/README.md) confirmed agent.ping in the database and UI. Next, inspect the default host and its group memberships. Review boards and lab visuals await Figma quota.
+[Lab 03](../labs/zabbix/hosts/README.md) confirmed one default host, one group membership and two templates. Next, inspect the agent.ping item definition and its value mapping. Figma publication remains pending.
 
 ## Verification
 
-From labs/zabbix run verify.ps1 and verify-agent.ps1. Both passed. The passive check succeeded while some template items remain unsupported.
+Run ./labs/zabbix/verify-hosts.ps1 in PowerShell 7. API and SQL memberships matched. Host and group names also matched the UI.

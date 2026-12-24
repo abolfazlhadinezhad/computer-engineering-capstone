@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Practical lab 03 · Host identity and group membership](labs/zabbix/hosts/README.md)
+
 - [Practical lab 02 · Trace a passive agent check](labs/zabbix/agent/README.md)
 
 - [Practical lab 01 · Zabbix setup and dashboard](labs/zabbix/README.md)

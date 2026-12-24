@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600">
+<title>Lab 03 / One host, one host group, two linked templates</title>
+<rect width="1120" height="600" fill="#102536"/>
+<path d="M398 289H520V191H710M520 289V417H710M520 325H710" fill="none" stroke="#88adbe" stroke-width="3"/>
+<circle cx="520" cy="289" r="7" fill="#98efcf"/>
+<text font-family="Arial" font-weight="700" x="44" y="49" font-size="16" fill="#98efcf">LAB 03    /    ZABBIX 8.0.1     +     HOST CONFIGURATION</text>
+<text font-family="Arial" font-weight="700" x="44" y="105" font-size="38" fill="#ffffff">One host, one group and two templates</text>
+<rect x="44" y="198" width="354" height="183" rx="14" fill="#f1f7f9"/><text font-family="Arial" font-weight="700" x="68" y="238" font-size="16" fill="#225365">HOST     /     ID 10084</text>
+<text font-family="Arial" font-weight="700" x="68" y="292" font-size="30" fill="#102536">Zabbix server</text>
+<text font-family="Arial" font-weight="400" x="68" y="345" font-size="20" fill="#224659">Agent     127.0.0.1:10050</text>
+<rect x="710" y="150" width="366" height="82" rx="10" fill="#98efcf"/><text font-family="Arial" font-weight="700" x="730" y="178" font-size="14" fill="#225365">HOST GROUP    /    ID 4</text>
+<text font-family="Arial" font-weight="700" x="730" y="210" font-size="22" fill="#102536">Zabbix servers</text>
+<rect x="710" y="284" width="366" height="82" rx="10" fill="#f1f7f9"/><text font-family="Arial" font-weight="700" x="730" y="312" font-size="14" fill="#225365">TEMPLATE  01</text>
+<text font-family="Arial" font-weight="700" x="730" y="344" font-size="22" fill="#102536">Linux by Zabbix agent</text>
+<rect x="710" y="376" width="366" height="82" rx="10" fill="#f1f7f9"/><text font-family="Arial" font-weight="700" x="730" y="404" font-size="14" fill="#225365">TEMPLATE  02</text>
+<text font-family="Arial" font-weight="700" x="730" y="436" font-size="22" fill="#102536">Zabbix server health</text>
+<text font-family="Arial" font-weight="400" x="540" y="179" font-size="17" fill="#98efcf">Member of</text>
+<text font-family="Arial" font-weight="400" x="540" y="312" font-size="17" fill="#f1f7f9">Monitored with</text>
+<text font-family="Arial" font-weight="700" x="44" y="510" font-size="16" fill="#ffba92">OBSERVED    /    24 DEC 2026</text>
+<text font-family="Arial" font-weight="400" x="44" y="553" font-size="21" fill="#f1f7f9">The Linux servers group has zero hosts, even though the Linux template is linked.</text>
+</svg>
