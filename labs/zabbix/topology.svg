@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620">
+<title>Lab 01 / Local Zabbix deployment</title>
+<rect width="1120" height="620" fill="#102536"/>
+<rect x="352" y="146" width="724" height="350" rx="18" fill="#19384d" stroke="#54859a"/>
+<path d="M288 328H398 M386 320L398 328L386 336 M668 328H720V248H774 M720 328V408H774 M904 306V350" stroke="#98efcf" stroke-width="3" fill="none"/>
+<text font-family="Arial" font-weight="700" x="44" y="49" font-size="16" fill="#98efcf">04    /    PRACTICAL REVIEW      +      LAB 01</text>
+<text font-family="Arial" font-weight="700" x="44" y="105" font-size="38" fill="#ffffff">Zabbix on one computer</text>
+<text font-family="Arial" font-weight="700" x="380" y="182" font-size="16" fill="#98efcf">CAPSTONE-ZBX    /    INTERNAL DOCKER NETWORK</text>
+<rect x="44" y="266" width="244" height="116" rx="12" fill="#f1f7f9"/>
+<text font-family="Arial" font-weight="700" x="62" y="300" font-size="22" fill="#102536">Local browser</text>
+<text font-family="Arial" font-weight="400" x="62" y="333" font-size="18" fill="#224659">127.0.0.1:18081</text>
+<text font-family="Arial" font-weight="400" x="62" y="360" font-size="17" fill="#224659">Windows loopback</text>
+<rect x="398" y="266" width="270" height="116" rx="12" fill="#98efcf"/>
+<text font-family="Arial" font-weight="700" x="416" y="300" font-size="22" fill="#102536">Web + API</text>
+<text font-family="Arial" font-weight="400" x="416" y="333" font-size="18" fill="#224659">Nginx   /   8080</text>
+<text font-family="Arial" font-weight="400" x="416" y="360" font-size="17" fill="#224659">Zabbix 8.0.1</text>
+<rect x="774" y="196" width="260" height="116" rx="12" fill="#f1f7f9"/>
+<text font-family="Arial" font-weight="700" x="792" y="230" font-size="22" fill="#102536">Server</text>
+<text font-family="Arial" font-weight="400" x="792" y="263" font-size="18" fill="#224659">TCP 10051</text>
+<text font-family="Arial" font-weight="400" x="792" y="290" font-size="17" fill="#224659">Zabbix 8.0.1</text>
+<rect x="774" y="350" width="260" height="116" rx="12" fill="#f1f7f9"/>
+<text font-family="Arial" font-weight="700" x="792" y="384" font-size="22" fill="#102536">PostgreSQL</text>
+<text font-family="Arial" font-weight="400" x="792" y="417" font-size="18" fill="#224659">TCP 5432</text>
+<text font-family="Arial" font-weight="400" x="792" y="444" font-size="17" fill="#224659">17.12   /   pgdata</text>
+<text font-family="Arial" font-weight="400" x="398" y="422" font-size="17" fill="#f1f7f9">Only web joins the frontend bridge.</text>
+<text font-family="Arial" font-weight="400" x="398" y="452" font-size="17" fill="#f1f7f9">Server and database stay internal.</text>
+<text font-family="Arial" font-weight="700" x="44" y="548" font-size="17" fill="#ffba92">OBSERVED    /    SERVER ONLINE     +     AGENT UNAVAILABLE</text>
+<text font-family="Arial" font-weight="400" x="44" y="585" font-size="19" fill="#f1f7f9">The default host expects an agent inside the server at 127.0.0.1:10050. No agent runs in this step.</text>
+</svg>

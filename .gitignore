@@ -1,2 +1,5 @@
 # Locally supplied typefaces
 /font/*.ttf
+
+# Per-machine lab credentials
+/labs/zabbix/.env

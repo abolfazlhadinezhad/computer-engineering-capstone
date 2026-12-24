@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-The [Zabbix review](reviews/zabbix/README.md) covers documentation and selected source files. Four [boards](reviews/zabbix/boards.md) are ready locally. Publish them in the existing design file when quota permits. The peer comparison remains conditional on data availability.
+[Lab 01](../labs/zabbix/README.md) verified the local Zabbix server and dashboard. Next, connect one isolated agent and verify one item. The [review boards](reviews/zabbix/boards.md) and lab visuals await Figma quota.
 
 ## Verification
 
-This stage contains documentation only. Check local Markdown links and run `git diff --cached --check` before committing. There are no application tests yet.
+Run labs/zabbix/verify.ps1 with the lab running. Repeat the authenticated dashboard check separately. The default agent is unavailable at this stage.

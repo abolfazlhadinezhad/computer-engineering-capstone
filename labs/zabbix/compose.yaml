@@ -1,0 +1,46 @@
+name: capstone-zbx
+x-db: &db
+  POSTGRES_DB: zabbix
+  POSTGRES_USER: zabbix
+  POSTGRES_PASSWORD: ${DB_PASSWORD:?Set a lab password in .env}
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment: *db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zabbix -d zabbix -h 127.0.0.1"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  server:
+    image: zabbix/zabbix-server-pgsql:alpine-8.0.1
+    environment:
+      <<: *db
+      DB_SERVER_HOST: db
+    depends_on:
+      db:
+        condition: service_healthy
+  web:
+    image: zabbix/zabbix-web-nginx-pgsql:alpine-8.0.1
+    environment:
+      <<: *db
+      DB_SERVER_HOST: db
+      ZBX_SERVER_HOST: server
+      PHP_TZ: Asia/Tehran
+    networks: [default, frontend]
+    ports:
+      - "127.0.0.1:18081:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+      server:
+        condition: service_started
+networks:
+  frontend: {}
+  default:
+    internal: true
+volumes:
+  pgdata:

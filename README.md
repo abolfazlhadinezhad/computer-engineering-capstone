@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Practical lab 01 · Zabbix setup and dashboard](labs/zabbix/README.md)
+
 - [Zabbix product review](docs/reviews/zabbix/README.md) · [Four diagrams and sources](docs/reviews/zabbix/boards.md)
 
 - [Design boards and editable source](docs/visuals/boards/README.md)
@@ -19,4 +21,4 @@ Index each plan, flowchart, wireframe, interface design and architecture decisio
 - Read the [project status](docs/status.md) for the next discussion and outstanding questions.
 - See the [topic comparison](docs/topics.md) for the initial research hypotheses.
 
-There is no application to run yet. The first milestone is a short research proposal with a feasible experiment and a baseline for comparison.
+The product is still in research. The Zabbix lab runs independently. The first milestone is a short research proposal with a feasible experiment and a baseline for comparison.
