@@ -1,6 +1,6 @@
 # Project status
 
-## Problem definition
+## Product comparison
 
 The student selected **Intelligent Network Behavior Monitoring & Anomaly Detection**. The research question, data and technology stack remain open.
 
@@ -25,7 +25,7 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-Review the [scope proposal](scope.md) and check whether available data supports the peer comparison before committing to that experiment.
+The [Zabbix review](reviews/zabbix/README.md) covers documentation and selected source files. Four [boards](reviews/zabbix/boards.md) are ready locally. Publish them in the existing design file when quota permits. The peer comparison remains conditional on data availability.
 
 ## Verification
 

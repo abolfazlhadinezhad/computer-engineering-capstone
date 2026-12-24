@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700">
+<rect width="1120" height="700" fill="#102536"/>
+<text x="44" y="48" fill="#98efcf" font-family="Arial" font-size="16" font-weight="700">03    /    COMPETITIVE ANALYSIS      +      ZABBIX  8.0</text>
+<text x="1010" y="48" fill="#bdd2df" font-family="Arial" font-size="16" font-weight="700">03   /   04</text>
+<text x="44" y="110" fill="#f1f7f9" font-family="Arial" font-size="37" font-weight="700">One device, two different contexts</text>
+<text x="44" y="152" fill="#bdd2df" font-family="Arial" font-size="20" font-weight="400">Synthetic example   /   Outbound MB per five minutes   /   Device A usually sends 10 MB</text>
+<rect x="44" y="585" fill="#355265" width="1032" height="1" rx="0"/>
+<rect x="44" y="190" fill="#193549" width="500" height="362" rx="14"/>
+<text x="68" y="229" fill="#f1f7f9" font-family="Arial" font-size="23" font-weight="700">Shared change</text>
+<rect x="80" y="284" fill="#ffba92" width="76" height="160" rx="4"/>
+<text x="103" y="272" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">80</text>
+<text x="110" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">A</text>
+<rect x="194" y="288" fill="#98efcf" width="76" height="156" rx="4"/>
+<text x="217" y="276" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">78</text>
+<text x="224" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">B</text>
+<rect x="308" y="280" fill="#98efcf" width="76" height="164" rx="4"/>
+<text x="331" y="268" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">82</text>
+<text x="338" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">C</text>
+<rect x="422" y="284" fill="#98efcf" width="76" height="160" rx="4"/>
+<text x="445" y="272" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">80</text>
+<text x="452" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">D</text>
+<rect x="66" y="444" fill="#bdd2df" width="456" height="1" rx="0"/>
+<text x="68" y="524" fill="#98efcf" font-family="Arial" font-size="19" font-weight="700">A minus median of B, C, D  =  0 MB</text>
+<rect x="575" y="190" fill="#193549" width="500" height="362" rx="14"/>
+<text x="599" y="229" fill="#f1f7f9" font-family="Arial" font-size="23" font-weight="700">Isolated change</text>
+<rect x="611" y="284" fill="#ffba92" width="76" height="160" rx="4"/>
+<text x="634" y="272" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">80</text>
+<text x="641" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">A</text>
+<rect x="725" y="426" fill="#98efcf" width="76" height="18" rx="4"/>
+<text x="748" y="414" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">9</text>
+<text x="755" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">B</text>
+<rect x="839" y="424" fill="#98efcf" width="76" height="20" rx="4"/>
+<text x="862" y="412" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">10</text>
+<text x="869" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">C</text>
+<rect x="953" y="422" fill="#98efcf" width="76" height="22" rx="4"/>
+<text x="976" y="410" fill="#f1f7f9" font-family="Arial" font-size="17" font-weight="700">11</text>
+<text x="983" y="472" fill="#bdd2df" font-family="Arial" font-size="17" font-weight="400">D</text>
+<rect x="597" y="444" fill="#bdd2df" width="456" height="1" rx="0"/>
+<text x="599" y="524" fill="#98efcf" font-family="Arial" font-size="19" font-weight="700">A minus median of B, C, D  =  +70 MB</text>
+<text x="44" y="623" fill="#ffba92" font-family="Arial" font-size="16" font-weight="700">FAILURE CASE</text>
+<text x="44" y="660" fill="#f1f7f9" font-family="Arial" font-size="19" font-weight="400">A group incident can resemble a routine update. Keep the individual signal and test both cases.</text>
+</svg>

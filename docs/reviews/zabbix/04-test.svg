@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700">
+<rect width="1120" height="700" fill="#102536"/>
+<text x="44" y="48" fill="#98efcf" font-family="Arial" font-size="16" font-weight="700">03    /    COMPETITIVE ANALYSIS      +      ZABBIX  8.0</text>
+<text x="1010" y="48" fill="#bdd2df" font-family="Arial" font-size="16" font-weight="700">04   /   04</text>
+<text x="44" y="110" fill="#f1f7f9" font-family="Arial" font-size="37" font-weight="700">What would count as an improvement?</text>
+<text x="44" y="152" fill="#bdd2df" font-family="Arial" font-size="20" font-weight="400">Proposed experiment   /   Identical device windows and labels for each method</text>
+<rect x="44" y="585" fill="#355265" width="1032" height="1" rx="0"/>
+<rect x="44" y="194" fill="#f1f7f9" width="326" height="126" rx="12"/>
+<text x="61" y="230" fill="#102536" font-family="Arial" font-size="21" font-weight="700">A    Fixed limit</text>
+<text x="61" y="267" fill="#102536" font-family="Arial" font-size="17" font-weight="400">One threshold per role</text>
+<text x="61" y="292" fill="#102536" font-family="Arial" font-size="17" font-weight="400">Fit on development data</text>
+<rect x="397" y="194" fill="#f1f7f9" width="326" height="126" rx="12"/>
+<text x="414" y="230" fill="#102536" font-family="Arial" font-size="21" font-weight="700">B    History</text>
+<text x="414" y="267" fill="#102536" font-family="Arial" font-size="17" font-weight="400">Compare a device with its</text>
+<text x="414" y="292" fill="#102536" font-family="Arial" font-size="17" font-weight="400">own previous time windows</text>
+<rect x="750" y="194" fill="#98efcf" width="326" height="126" rx="12"/>
+<text x="767" y="230" fill="#102536" font-family="Arial" font-size="21" font-weight="700">C    History + peers</text>
+<text x="767" y="267" fill="#102536" font-family="Arial" font-size="17" font-weight="400">Add current role context</text>
+<text x="767" y="292" fill="#102536" font-family="Arial" font-size="17" font-weight="400">Exclude the target device</text>
+<text x="44" y="375" fill="#98efcf" font-family="Arial" font-size="16" font-weight="700">TIME ORDER</text>
+<rect x="44" y="400" fill="#f1f7f9" width="410" height="56" rx="6"/>
+<text x="62" y="434" fill="#102536" font-family="Arial" font-size="18" font-weight="700">Fit on past data</text>
+<rect x="460" y="400" fill="#bdd2df" width="262" height="56" rx="6"/>
+<text x="478" y="434" fill="#102536" font-family="Arial" font-size="18" font-weight="700">Tune thresholds</text>
+<rect x="728" y="400" fill="#98efcf" width="348" height="56" rx="6"/>
+<text x="746" y="434" fill="#102536" font-family="Arial" font-size="18" font-weight="700">Test once on later data</text>
+<text x="44" y="510" fill="#f1f7f9" font-family="Arial" font-size="19" font-weight="700">Primary measure</text>
+<text x="280" y="510" fill="#bdd2df" font-family="Arial" font-size="19" font-weight="400">False alerts per 100 verified benign device-hours</text>
+<text x="44" y="550" fill="#f1f7f9" font-family="Arial" font-size="19" font-weight="700">Guardrail</text>
+<text x="280" y="550" fill="#bdd2df" font-family="Arial" font-size="19" font-weight="400">Check incident recall separately for isolated and group changes.</text>
+<text x="44" y="623" fill="#ffba92" font-family="Arial" font-size="16" font-weight="700">DATA REQUIREMENT</text>
+<text x="44" y="660" fill="#f1f7f9" font-family="Arial" font-size="19" font-weight="400">Stable IDs, known roles, concurrent samples and reliable labels. Keep unknown periods separate.</text>
+</svg>

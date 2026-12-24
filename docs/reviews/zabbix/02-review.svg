@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700">
+<rect width="1120" height="700" fill="#102536"/>
+<text x="44" y="48" fill="#98efcf" font-family="Arial" font-size="16" font-weight="700">03    /    COMPETITIVE ANALYSIS      +      ZABBIX  8.0</text>
+<text x="1010" y="48" fill="#bdd2df" font-family="Arial" font-size="16" font-weight="700">02   /   04</text>
+<text x="44" y="110" fill="#f1f7f9" font-family="Arial" font-size="37" font-weight="700">How an operator reviews an alert</text>
+<text x="44" y="152" fill="#bdd2df" font-family="Arial" font-size="20" font-weight="400">Illustrative workflow   /   One office workstation   /   No measured incident data</text>
+<rect x="44" y="585" fill="#355265" width="1032" height="1" rx="0"/>
+<rect x="69" y="218" fill="#355265" width="3" height="75" rx="0"/>
+<rect x="48" y="189" fill="#98efcf" width="45" height="45" rx="22"/>
+<text x="60" y="218" fill="#102536" font-family="Arial" font-size="16" font-weight="700">01</text>
+<text x="116" y="219" fill="#f1f7f9" font-family="Arial" font-size="21" font-weight="700">Check freshness</text>
+<text x="393" y="218" fill="#bdd2df" font-family="Arial" font-size="18" font-weight="400">Confirm the last sample time before interpreting silence.</text>
+<rect x="69" y="293" fill="#355265" width="3" height="75" rx="0"/>
+<rect x="48" y="264" fill="#98efcf" width="45" height="45" rx="22"/>
+<text x="60" y="293" fill="#102536" font-family="Arial" font-size="16" font-weight="700">02</text>
+<text x="116" y="294" fill="#f1f7f9" font-family="Arial" font-size="21" font-weight="700">Inspect the signal</text>
+<text x="393" y="293" fill="#bdd2df" font-family="Arial" font-size="18" font-weight="400">Open the item history and compare it with the rule window.</text>
+<rect x="69" y="368" fill="#355265" width="3" height="75" rx="0"/>
+<rect x="48" y="339" fill="#98efcf" width="45" height="45" rx="22"/>
+<text x="60" y="368" fill="#102536" font-family="Arial" font-size="16" font-weight="700">03</text>
+<text x="116" y="369" fill="#f1f7f9" font-family="Arial" font-size="21" font-weight="700">Review the problem</text>
+<text x="393" y="368" fill="#bdd2df" font-family="Arial" font-size="18" font-weight="400">Filter by host and time. Inspect related events and prior updates.</text>
+<rect x="69" y="443" fill="#355265" width="3" height="75" rx="0"/>
+<rect x="48" y="414" fill="#98efcf" width="45" height="45" rx="22"/>
+<text x="60" y="443" fill="#102536" font-family="Arial" font-size="16" font-weight="700">04</text>
+<text x="116" y="444" fill="#f1f7f9" font-family="Arial" font-size="21" font-weight="700">Acknowledge</text>
+<text x="393" y="443" fill="#bdd2df" font-family="Arial" font-size="18" font-weight="400">Record who is investigating. Add a note with the evidence.</text>
+<rect x="48" y="489" fill="#ffba92" width="45" height="45" rx="22"/>
+<text x="60" y="518" fill="#102536" font-family="Arial" font-size="16" font-weight="700">05</text>
+<text x="116" y="519" fill="#f1f7f9" font-family="Arial" font-size="21" font-weight="700">Verify recovery</text>
+<text x="393" y="518" fill="#bdd2df" font-family="Arial" font-size="18" font-weight="400">Check the next values. Manual closure depends on trigger settings.</text>
+<text x="44" y="623" fill="#ffba92" font-family="Arial" font-size="16" font-weight="700">CAPSTONE PROPOSAL</text>
+<text x="44" y="660" fill="#f1f7f9" font-family="Arial" font-size="19" font-weight="400">Store the review outcome separately from recovery. An acknowledged alert can still require attention.</text>
+</svg>

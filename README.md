@@ -2,9 +2,11 @@
 
 **Intelligent Network Behavior Monitoring & Anomaly Detection**
 
-**Current phase** | Problem definition. The research question, dataset, architecture and technology stack are open.
+**Current phase** | Product comparison. The research question, dataset, architecture and technology stack are open.
 
 ## Project records
+
+- [Zabbix product review](docs/reviews/zabbix/README.md) · [Four diagrams and sources](docs/reviews/zabbix/boards.md)
 
 - [Design boards and editable source](docs/visuals/boards/README.md)
 
