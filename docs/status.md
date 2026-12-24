@@ -2,24 +2,24 @@
 
 ## Problem definition
 
-The student selected **Intelligent Network Behavior Monitoring & Anomaly Detection**. The target environment, research question, data and technology stack remain open.
+The student selected **Intelligent Network Behavior Monitoring & Anomaly Detection**. The research question, data and technology stack remain open.
 
 ## Agreed constraints
 
-- Work in small, documented increments over several months.
-- Combine multiple core computer engineering courses in a coherent system.
-- Design an evaluation that could support a research paper. Publication depends on the evidence and originality of the findings.
+- Allow 3 to 5 months for the entire capstone, including study, implementation, testing, deployment, evaluation, documentation and a complete paper manuscript. Further expansion is optional.
+- Choose methods the student can implement and explain using undergraduate coursework plus limited independent study, without specialist supervision.
+- Document the evaluation and its limitations in the paper. Publication depends on the evidence and originality of the findings.
 - Use the local IRANSansX family for Persian output. A fresh clone will need the font files supplied separately before Persian rendering can be verified.
 
 ## Product direction
 
 - Build and deploy a software product focused on networks and defensive security. Web and mobile delivery are options. The client mix is open.
 - Integrate programming, software design, databases and testing with networking, operating systems and secure computing.
-- Prefer a measurable learning component and a meaningful role for automata or formal languages. Hardware is optional.
+- Learn typical behavior for each device over time alongside network management and monitoring. Consider automata only where useful. Hardware is optional.
 
 ## Next discussion
 
-Review the [problem draft](problem.md). Decide whether a teaching lab with known device roles is the right setting for comparing individual and group behavior.
+Agree on the essential [management tasks](problem.md) for a small or medium business and identify which can be tested within the full project budget.
 
 ## Verification
 

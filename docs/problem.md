@@ -1,12 +1,16 @@
-# Which changes in device behavior deserve review?
+# Managing a network and recognizing changes in device behavior
 
-**Discussion draft.** The topic is confirmed. The setting and evaluation below are proposals.
+## Agreed direction
 
-## Decision and setting
+Build a platform adaptable to different networks. Focus the capstone on small and medium businesses. Administrators need to manage devices, monitor the network as a whole and understand how each device changes its behavior over time.
 
-An administrator of a teaching lab needs to decide which devices to review after a change in network activity. At the start of a class, many workstations may contact a new course service together. Later, one workstation may repeatedly contact an unfamiliar service while its peers remain idle. Both changes are unusual relative to yesterday. The administrator needs evidence to decide which one warrants attention. Neither observation alone proves an intrusion.
+## Proposed management tasks
 
-## Problem
+An administrator maintains a device inventory, assigns roles, checks availability and traffic trends, and records the outcome of alert reviews. The exact tasks remain open.
+
+For example, many office computers may contact a new service during a scheduled update. Later, one computer repeatedly contacts an unfamiliar service while its peers remain idle. Both patterns differ from yesterday. The administrator needs evidence to decide which change warrants review.
+
+## Proposed research focus
 
 Given authorized connection summaries over time, identify deviations from a device's usual behavior and explain how they compare with devices performing the same role at the same time. For each flagged device, show the observation period, what changed, the expected range and the peer comparison. If history or peer data is insufficient, make that uncertainty visible.
 
