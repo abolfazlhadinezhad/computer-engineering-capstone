@@ -17,9 +17,15 @@ The student selected **Intelligent Network Behavior Monitoring & Anomaly Detecti
 - Integrate programming, software design, databases and testing with networking, operating systems and secure computing.
 - Learn typical behavior for each device over time alongside network management and monitoring. Consider automata only where useful. Hardware is optional.
 
-## Next discussion
+## Evaluation constraints
 
-Agree on the essential [management tasks](problem.md) for a small or medium business and identify which can be tested within the full project budget.
+Plan for one computer. Access to an organization or a multi-device lab is optional. Preserve rigorous testing and reproducible evaluation while avoiding unnecessary complexity.
+
+For local functional tests, replay synthetic connection summaries from several simulated devices. For the proposed peer comparison, check independent datasets for stable device identifiers, roles, overlapping activity and reliable labels. If those are missing, revisit the research question. Report simulation results separately and limit claims to the environments tested.
+
+## Next step
+
+Propose the essential [management tasks](problem.md) for a small or medium business and identify which can be tested within the full project budget.
 
 ## Verification
 
