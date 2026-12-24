@@ -15,3 +15,13 @@ Use the same questions for each candidate. Mark unknowns explicitly and identify
 ## Selection milestone
 
 Discuss the three proposals with the student. For the preferred candidate, verify the closest prior work and the availability of the resources needed for a pilot. Record the chosen question, scope exclusions, evaluation plan and reasons for the choice in a short proposal before planning implementation.
+
+## Initial candidates
+
+These are hypotheses. Prior work, access to data and feasibility remain unverified.
+
+1. **Network session monitoring for lab administrators.** Compare a statistical anomaly detector with and without state transitions from a session model. Measure false alerts per hour at matched recall and processing time per event. Pilot with synthetic lab sequences including benign retries. Check whether ordinary variations overwhelm the alerts.
+2. **Access policy review for service owners.** Represent access requests as graph paths and time-dependent rules as automata. Compare learned prioritization of changed permissions with a fixed ordering. Measure recall in the first ten reviews and review time. Pilot on a small fictional service graph with independently labeled changes. Check whether enough realistic labels are available.
+3. **Incident grouping for operations teams.** Combine service dependencies and event order to group network and host alerts into incidents. Compare with time-window grouping using pairwise F1 and reporting delay. Pilot by replaying overlapping simulated outages. Check whether concurrent incidents are incorrectly merged.
+
+Keep test scenarios separate from training scenarios. Synthetic pilots establish feasibility only. Revisit the question if a simpler baseline performs equally well.

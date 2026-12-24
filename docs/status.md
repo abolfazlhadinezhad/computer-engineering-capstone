@@ -11,9 +11,15 @@ The repository has a working agreement and a [topic comparison guide](topics.md)
 - Design an evaluation that could support a research paper. Publication depends on the evidence and originality of the findings.
 - Use the local IRANSansX family for Persian output. A fresh clone will need the font files supplied separately before Persian rendering can be verified.
 
+## Product direction
+
+- Build and deploy a software product focused on networks and defensive security. Web and mobile delivery are options. The client mix is open.
+- Integrate programming, software design, databases and testing with networking, operating systems and secure computing.
+- Prefer a measurable learning component and a meaningful role for automata or formal languages. Hardware is optional.
+
 ## Next discussion
 
-Ask the student which courses they want to combine, what problems interest them, what hardware and data they can access, and what deadlines or university requirements apply. Use the answers to draft three comparable proposals in the topic guide. Leave the choice open for discussion.
+Compare the [three candidates](topics.md#initial-candidates) with the student. Clarify the target user, access to authorized data or a lab, time budget and academic constraints before shortlisting. Defer technology selection until the problem is agreed.
 
 ## Verification
 
