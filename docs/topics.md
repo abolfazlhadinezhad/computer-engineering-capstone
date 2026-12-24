@@ -14,7 +14,7 @@ Use the same questions for each candidate. Mark unknowns explicitly and identify
 
 ## Selection milestone
 
-Discuss the three proposals with the student. For the preferred candidate, verify the closest prior work and the availability of the resources needed for a pilot. Record the chosen question, scope exclusions, evaluation plan and reasons for the choice in a short proposal before planning implementation.
+The student selected the first topic. The session model and evaluation below remain proposals. Verify the closest prior work and the availability of the resources needed for a pilot. Record the chosen question, scope exclusions, evaluation plan and reasons for the choice in a short proposal before planning implementation.
 
 ## Initial candidates
 

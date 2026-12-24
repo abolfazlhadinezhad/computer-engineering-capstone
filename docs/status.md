@@ -1,8 +1,8 @@
 # Project status
 
-## Topic discovery
+## Problem definition
 
-The repository has a working agreement and a [topic comparison guide](topics.md). No topic, programming language, hardware platform or dataset has been selected.
+The student selected **Intelligent Network Behavior Monitoring & Anomaly Detection**. The target environment, research question, data and technology stack remain open.
 
 ## Agreed constraints
 
@@ -19,7 +19,7 @@ The repository has a working agreement and a [topic comparison guide](topics.md)
 
 ## Next discussion
 
-Compare the [three candidates](topics.md#initial-candidates) with the student. Clarify the target user, access to authorized data or a lab, time budget and academic constraints before shortlisting. Defer technology selection until the problem is agreed.
+Describe the inputs, detection method and outputs of the current network intrusion detection system (NIDS) coursework. Identify one distinct problem for the capstone before choosing a technical approach.
 
 ## Verification
 
