@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 05](../labs/zabbix/templates/README.md) traced agent.ping to its Linux template. For Lab 06, inspect the inherited trigger that uses agent.ping and explain its expression before simulating an outage.
+[Lab 06](../labs/zabbix/triggers/README.md) traced the availability trigger to the internal agent availability item. For Lab 07, test one controlled agent interruption and recovery on the isolated stack, recording both item streams and event times.
 
 ## Verification
 
-Lab 05 matched 158 host items to the UI and confirmed that cancelling an interval edit retained 1m. Repeat with the [SQL](../labs/zabbix/templates/inspect.sql) and form steps. Saved overrides remain untested. [Lab 04](../labs/zabbix/items/README.md) retains the sample and gap checks.
+Lab 06 replay matched both historical transitions. Run python labs/zabbix/triggers/verify.py or repeat the [live SQL](../labs/zabbix/triggers/inspect.sql) on the original database. No new outage was induced. [Lab 05](../labs/zabbix/templates/README.md) retains the inheritance checks.

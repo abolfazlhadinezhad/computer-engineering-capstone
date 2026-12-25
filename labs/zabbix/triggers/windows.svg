@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590">
+<rect width="1120" height="590" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">LAB 06    /    ZABBIX 8.0.1                          24 DEC 2026    /    UTC    /    SECONDS SHOWN</text>
+<text x="44" y="98" font-size="36" font-weight="bold">What opened and closed the problem?</text>
+<text x="44" y="142" font-size="21">Agent availability     /     0 unavailable      1 available      2 unknown</text>
+<rect x="44" y="175" width="496" height="255" rx="15" fill="#ffca9d"/>
+<rect x="580" y="175" width="496" height="255" rx="15" fill="#98efcf"/>
+<g fill="#102536" font-size="18" text-anchor="middle">
+<g font-weight="bold" font-size="24">
+<text x="292" y="218">13:36:26    /    PROBLEM</text>
+<text x="828" y="218">14:05:26    /    OK</text>
+</g>
+<path d="M92 282H492 M628 282H1028" stroke="#102536" stroke-width="2"/>
+<g fill="#102536">
+<circle cx="142" cy="282" r="25"/><circle cx="442" cy="282" r="25"/>
+<circle cx="678" cy="282" r="25"/><circle cx="828" cy="282" r="25"/><circle cx="978" cy="282" r="25"/>
+</g>
+<circle cx="292" cy="282" r="25" fill="#ffca9d" stroke="#102536" stroke-width="2" stroke-dasharray="4 4"/>
+<g fill="white" font-size="23">
+<text x="142" y="290">0</text><text x="442" y="290">0</text><text x="678" y="290">0</text><text x="828" y="290">0</text><text x="978" y="290">1</text>
+</g>
+<text x="142" y="340">13:34:26</text><text x="292" y="340">No sample</text><text x="442" y="340">13:36:26</text>
+<text x="678" y="340">14:03:26</text><text x="828" y="340">14:04:26</text><text x="978" y="340">14:05:26</text>
+<text x="292" y="397" font-size="22">max(0, 0) = 0</text><text x="828" y="397" font-size="22">max(0, 0, 1) = 1</text>
+</g>
+<text x="44" y="483" font-size="23" font-weight="bold">29 minutes between events</text>
+<text x="44" y="528" font-size="19">The first stored agent.ping response arrived at 14:04:41, about 45 seconds before recovery.</text>
+<text x="44" y="559" font-size="19">Only availability samples enter the three-minute window.</text>
+</g></svg>
