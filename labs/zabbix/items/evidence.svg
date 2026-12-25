@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710">
+<title>Lab 04 | Agent ping and the missing interval</title>
+<rect x="0" y="0" width="1120" height="710" rx="0" fill="#102536"/>
+<text x="44" y="48" font-family="Arial" font-weight="700" font-size="16" fill="#98efcf">LAB 04    /    ZABBIX 8.0.1     +     25 DEC 2026     /     UTC</text>
+<text x="44" y="106" font-family="Arial" font-weight="700" font-size="38" fill="#f1f7f9">What does Up (1) actually tell us?</text>
+<rect x="44" y="144" width="332" height="136" rx="12" fill="#f1f7f9"/>
+<text x="66" y="177" font-family="Arial" font-weight="700" font-size="17" fill="#246257">Request</text>
+<text x="66" y="220" font-family="Arial" font-weight="700" font-size="28" fill="#102536">agent.ping</text>
+<text x="66" y="254" font-family="Arial" font-weight="400" font-size="18" fill="#102536">Passive check</text>
+<rect x="394" y="144" width="332" height="136" rx="12" fill="#f1f7f9"/>
+<text x="416" y="177" font-family="Arial" font-weight="700" font-size="17" fill="#246257">Store</text>
+<text x="416" y="220" font-family="Arial" font-weight="700" font-size="28" fill="#102536">history_uint</text>
+<text x="416" y="254" font-family="Arial" font-weight="400" font-size="18" fill="#102536">Raw value 1</text>
+<rect x="744" y="144" width="332" height="136" rx="12" fill="#98efcf"/>
+<text x="766" y="177" font-family="Arial" font-weight="700" font-size="17" fill="#246257">Display</text>
+<text x="766" y="220" font-family="Arial" font-weight="700" font-size="28" fill="#102536">Up (1)</text>
+<text x="766" y="254" font-family="Arial" font-weight="400" font-size="18" fill="#102536">Value mapping</text>
+<text x="44" y="333" font-family="Arial" font-weight="700" font-size="21" fill="#98efcf">11 samples, 10 intervals of 60 seconds</text>
+<rect x="60" y="389" width="1000" height="3" rx="0" fill="#4e8391"/>
+<rect x="45" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="55" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="42" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:35</text>
+<rect x="145" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="155" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="142" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:36</text>
+<rect x="245" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="255" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="242" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:37</text>
+<rect x="345" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="355" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="342" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:38</text>
+<rect x="445" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="455" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="442" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:39</text>
+<rect x="545" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="555" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="542" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:40</text>
+<rect x="645" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="655" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="642" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:41</text>
+<rect x="745" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="755" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="742" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:42</text>
+<rect x="845" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="855" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="842" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:43</text>
+<rect x="945" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="955" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="942" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:44</text>
+<rect x="1045" y="375" width="31" height="31" rx="15" fill="#98efcf"/>
+<text x="1055" y="396" font-family="Arial" font-weight="700" font-size="17" fill="#102536">1</text>
+<text x="1042" y="437" font-family="Arial" font-weight="400" font-size="14" fill="#f1f7f9">07:45</text>
+<text x="44" y="479" font-family="Arial" font-weight="400" font-size="16" fill="#bdd2df">Each sample arrived at second 57. Times above show hours and minutes.</text>
+<rect x="44" y="514" width="1032" height="1" rx="0" fill="#426074"/>
+<text x="44" y="558" font-family="Arial" font-weight="700" font-size="17" fill="#ffba92">PRECEDING GAP    /    61,380 SECONDS</text>
+<text x="44" y="602" font-family="Arial" font-weight="700" font-size="21" fill="#f1f7f9">24 Dec 14:32:57</text>
+<text x="855" y="602" font-family="Arial" font-weight="700" font-size="21" fill="#f1f7f9">25 Dec 07:35:57</text>
+<rect x="260" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="280" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="300" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="320" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="340" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="360" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="380" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="400" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="420" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="440" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="460" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="480" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="500" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="520" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="540" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="560" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="580" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="600" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="620" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="640" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="660" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="680" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="700" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="720" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="740" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="760" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="780" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<rect x="800" y="593" width="10" height="3" rx="0" fill="#ffba92"/>
+<text x="44" y="660" font-family="Arial" font-weight="400" font-size="20" fill="#f1f7f9">Both endpoints recorded 1. Agent availability between them is unknown.</text>
+</svg>
