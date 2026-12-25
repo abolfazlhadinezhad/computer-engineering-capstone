@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="565" viewBox="0 0 1120 565">
+<rect width="1120" height="565" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">LAB 07    /    ZABBIX 8.0.1                 25 DEC 2026    /    ONE CONTROLLED INTERRUPTION</text>
+<text x="44" y="100" font-size="36" font-weight="bold">How long was the agent down?</text>
+<text x="44" y="144" font-size="19">Seconds since container exit at 10:29:06.355 UTC</text>
+<path d="M240 198H1050 M240 198V443 M420 198V443 M600 198V443 M780 198V443 M960 198V443" stroke="#466073" fill="none"/>
+<g text-anchor="middle" font-size="16">
+<text x="240" y="187">0</text><text x="420" y="187">60</text><text x="600" y="187">120</text><text x="780" y="187">180</text><text x="960" y="187">240</text>
+</g>
+<g font-size="20" font-weight="bold">
+<text x="44" y="253">Container</text><text x="44" y="332">Availability</text><text x="44" y="412">Trigger</text>
+</g>
+<rect x="240" y="222" width="610.06" height="48" rx="7" fill="#ffca9d"/>
+<rect x="850.06" y="222" width="199.94" height="48" rx="7" fill="#98efcf"/>
+<rect x="240" y="381" width="601.54" height="48" rx="7" fill="#98efcf"/>
+<rect x="841.54" y="381" width="180.21" height="48" rx="7" fill="#ffca9d"/>
+<rect x="1021.75" y="381" width="28.25" height="48" rx="6" fill="#98efcf"/>
+<g fill="#98efcf"><circle cx="301" cy="325" r="20"/><circle cx="1021.75" cy="325" r="20"/></g>
+<g fill="#ffca9d"><circle cx="481" cy="325" r="20"/><circle cx="661" cy="325" r="20"/><circle cx="841.54" cy="325" r="20"/></g>
+<g font-size="18" font-weight="bold" fill="#102536" text-anchor="middle">
+<text x="545" y="252">Stopped for 203.35 s</text><text x="950" y="252">Running</text>
+<text x="301" y="331">1</text><text x="481" y="331">0</text><text x="661" y="331">0</text><text x="841.54" y="331">0</text><text x="1021.75" y="331">1</text>
+<text x="541" y="411">OK for 200.51 s after stop</text><text x="932" y="411">Problem 60.07 s</text>
+</g>
+<text x="44" y="488" font-size="20" fill="#98efcf">The trigger cleared 57.23 s after restart.</text>
+<text x="44" y="528" font-size="18">Dots show recorded availability samples. A 1 means available and a 0 means unavailable.</text>
+</g></svg>

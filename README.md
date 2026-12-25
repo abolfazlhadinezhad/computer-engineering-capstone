@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Lab 07 · Controlled agent interruption and recovery](labs/zabbix/outage/README.md)
+
 - [Lab 06 · Agent availability trigger and event replay](labs/zabbix/triggers/README.md)
 
 - [Lab 05 · Template inheritance and host item counts](labs/zabbix/templates/README.md)

@@ -1,0 +1,5 @@
+20261225:102906.511 Zabbix agent item "system.cpu.util[,steal]" on host "Zabbix server" failed: first network error, wait for 15 seconds
+20261225:102921.512 Zabbix agent item "system.cpu.load[all,avg15]" on host "Zabbix server" failed: another network error, wait for 15 seconds
+20261225:102936.510 Zabbix agent item "system.uptime" on host "Zabbix server" failed: another network error, wait for 15 seconds
+20261225:102951.509 temporarily disabling Zabbix agent checks on host "Zabbix server": interface unavailable
+20261225:103251.501 enabling Zabbix agent checks on host "Zabbix server": interface became available

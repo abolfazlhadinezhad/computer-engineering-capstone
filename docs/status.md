@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 06](../labs/zabbix/triggers/README.md) traced the availability trigger to the internal agent availability item. For Lab 07, test one controlled agent interruption and recovery on the isolated stack, recording both item streams and event times.
+[Lab 07](../labs/zabbix/outage/README.md) measured one controlled agent interruption. Proposed Lab 08: trace event 9 from problem to recovery in the action history and check whether any notification was attempted, without sending messages.
 
 ## Verification
 
-Lab 06 replay matched both historical transitions. Run python labs/zabbix/triggers/verify.py or repeat the [live SQL](../labs/zabbix/triggers/inspect.sql) on the original database. No new outage was induced. [Lab 05](../labs/zabbix/templates/README.md) retains the inheritance checks.
+The agent recovered and the archived evidence passed python labs/zabbix/outage/verify.py. Detection took 200.51 s and recovery detection took 57.23 s in this run. [Lab 06](../labs/zabbix/triggers/README.md) explains the rule. Notification delivery remains untested.
