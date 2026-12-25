@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Lab 05 · Template inheritance and host item counts](labs/zabbix/templates/README.md)
+
 - [Lab 04 · Item settings and value mapping](labs/zabbix/items/README.md)
 
 - [Practical lab 03 · Host identity and group membership](labs/zabbix/hosts/README.md)

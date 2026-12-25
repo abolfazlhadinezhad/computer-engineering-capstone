@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 04](../labs/zabbix/items/README.md) traced agent.ping. Next, inspect the Linux template inheritance in the host UI. The Lab 04 diagram and three UI captures are on the research page.
+[Lab 05](../labs/zabbix/templates/README.md) traced agent.ping to its Linux template. For Lab 06, inspect the inherited trigger that uses agent.ping and explain its expression before simulating an outage.
 
 ## Verification
 
-The agent check, live SQL and archived sample verification passed. Run python labs/zabbix/items/verify.py to check 11 responses and the preceding gap. Trend persistence and retention expiry remain open.
+Lab 05 matched 158 host items to the UI and confirmed that cancelling an interval edit retained 1m. Repeat with the [SQL](../labs/zabbix/templates/inspect.sql) and form steps. Saved overrides remain untested. [Lab 04](../labs/zabbix/items/README.md) retains the sample and gap checks.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580">
+<rect width="1120" height="580" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">LAB 05    /    ZABBIX 8.0.1                                      25 DEC 2026    /    LOCAL SNAPSHOT</text>
+<text x="44" y="96" font-size="36" font-weight="bold">One definition, two item IDs</text>
+<rect x="44" y="130" width="314" height="174" rx="14" fill="#98efcf"/>
+<rect x="402" y="130" width="314" height="174" rx="14" fill="#f1f7f9"/>
+<rect x="760" y="130" width="314" height="174" rx="14" fill="#ffca9d"/>
+<path d="M365 217h27m-9 -9 9 9 -9 9 M723 217h27m-9 -9 9 9 -9 9" stroke="#f1f7f9" stroke-width="3" fill="none"/>
+<g fill="#102536" font-size="17">
+<text x="64" y="162">01    TEMPLATE   /   10001</text>
+<text x="422" y="162">02    HOST   /   10084</text>
+<text x="780" y="162">03    HISTORY_UINT</text>
+<g font-weight="bold" font-size="23">
+<text x="64" y="204">Linux by Zabbix agent</text><text x="422" y="204">Zabbix server</text><text x="780" y="204">1   /   Up</text>
+</g>
+<text x="64" y="246">agent.ping    /    item 42197</text><text x="64" y="274">Default interval    1m</text>
+<text x="422" y="246">agent.ping    /    item 42237</text><text x="422" y="274">Parent item    42197</text>
+<text x="780" y="246">Stored under item 42237</text><text x="780" y="274">08:05:57 UTC</text>
+</g>
+<text x="44" y="369" font-size="26" font-weight="bold">Where the 158 host items came from</text>
+<rect x="44" y="397" width="300" height="56" fill="#98efcf"/><rect x="344" y="397" width="209" height="56" fill="#ffca9d"/><rect x="553" y="397" width="521" height="56" fill="#f1f7f9"/>
+<g fill="#102536" font-size="18" font-weight="bold" text-anchor="middle">
+<text x="194" y="432">46   Linux</text><text x="448" y="432">32   Discovered</text><text x="814" y="432">80   Zabbix server health</text>
+</g>
+<path d="M45 462v10h507v-10" stroke="#98efcf" fill="none" stroke-width="2"/>
+<text x="44" y="503" font-size="18" fill="#98efcf">78 items trace back to the Linux template</text>
+<text x="44" y="548" font-size="18">Counted separately     /     6 discovery rules     /     54 item prototypes</text>
+</g></svg>
