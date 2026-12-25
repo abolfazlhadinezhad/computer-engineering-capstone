@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 03](../labs/zabbix/hosts/README.md) confirmed one default host, one group membership and two templates. Next, inspect the agent.ping item definition and its value mapping. Figma publication remains pending.
+[Lab 04](../labs/zabbix/items/README.md) traced agent.ping. Next, inspect the Linux template inheritance in the host UI. Figma pending.
 
 ## Verification
 
-Run ./labs/zabbix/verify-hosts.ps1 in PowerShell 7. API and SQL memberships matched. Host and group names also matched the UI.
+Agent verification and the Lab 04 SQL checks passed. Retention expiry remains untested.

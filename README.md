@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Lab 04 · Item settings and value mapping](labs/zabbix/items/README.md)
+
 - [Practical lab 03 · Host identity and group membership](labs/zabbix/hosts/README.md)
 
 - [Practical lab 02 · Trace a passive agent check](labs/zabbix/agent/README.md)

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360">
+<rect width="1000" height="360" fill="#102536"/>
+<g font-family="Arial" fill="white">
+<text x="40" y="46" font-size="18" fill="#98efcf">LAB 04   /   ZABBIX 8.0.1     +     25 DEC 2026</text>
+<text x="40" y="98" font-size="34">How the dashboard gets Up (1)</text>
+<path d="M142 179H850" stroke="#98efcf" stroke-width="3"/>
+<g fill="#98efcf"><circle cx="142" cy="179" r="19"/><circle cx="380" cy="179" r="19"/><circle cx="618" cy="179" r="19"/><circle cx="850" cy="179" r="19"/></g>
+<g text-anchor="middle" font-size="20" fill="#102536"><text x="142" y="186">1</text><text x="380" y="186">1</text><text x="618" y="186">1</text><text x="850" y="186">1</text></g>
+<text x="99" y="237" font-size="20" xml:space="preserve">07:38:57</text><text x="337" y="237" font-size="20">07:39:57</text><text x="575" y="237" font-size="20">07:40:57</text><text x="807" y="237" font-size="20">07:41:57</text>
+<text x="40" y="309" font-size="20" fill="#98efcf">UTC    /    agent.ping     /     60 seconds between samples     /     Value map     1 = Up</text>
+</g></svg>
