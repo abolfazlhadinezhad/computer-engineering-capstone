@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Lab 08 · Problem recovery and notification evidence](labs/zabbix/actions/README.md)
+
 - [Lab 07 · Controlled agent interruption and recovery](labs/zabbix/outage/README.md)
 
 - [Lab 06 · Agent availability trigger and event replay](labs/zabbix/triggers/README.md)

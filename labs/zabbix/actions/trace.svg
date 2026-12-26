@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="410">
+<rect width="1040" height="410" rx="18" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="40" y="42" font-size="16" fill="#98efcf">LAB 08    /    TRIGGER 22391    /    25 DEC 2026    /    UTC</text>
+<text x="40" y="92" font-size="34" font-weight="bold">Did the incident generate a message?</text>
+<rect x="40" y="128" width="330" height="110" rx="12" fill="#ffca9d"/>
+<rect x="670" y="128" width="330" height="110" rx="12" fill="#98efcf"/>
+<path d="M385 192H651l-12 -10m12 10 -12 10" stroke="white" fill="none" stroke-width="3"/>
+<g text-anchor="middle" font-size="20">
+<text x="520" y="174">event_recovery</text>
+<g fill="#102536">
+<text x="205" y="172" font-weight="bold">Event 9   /   PROBLEM</text><text x="205" y="210">10:32:26</text>
+<text x="835" y="172" font-weight="bold">Event 10   /   OK</text><text x="835" y="210">10:33:26</text>
+</g></g>
+<path d="M205 245v21h630v-21M520 266v20" stroke="#98efcf" stroke-width="2" fill="none"/>
+<rect x="40" y="286" width="960" height="90" rx="12" fill="#203e52"/>
+<text x="65" y="323" font-size="22" font-weight="bold">0 matching alerts</text>
+<text x="65" y="353" font-size="18">Both event IDs checked in eventid and p_eventid. The action log was empty.</text>
+</g></svg>

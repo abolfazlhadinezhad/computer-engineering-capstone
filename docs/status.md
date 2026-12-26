@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 07](../labs/zabbix/outage/README.md) measured one controlled agent interruption. Proposed Lab 08: trace event 9 from problem to recovery in the action history and check whether any notification was attempted, without sending messages.
+[Lab 08](../labs/zabbix/actions/README.md) traced problem 9 to recovery 10. For Lab 09, inspect how one Linux discovery rule and its prototype produced a host item from [Lab 05](../labs/zabbix/templates/README.md).
 
 ## Verification
 
-The agent recovered and the archived evidence passed python labs/zabbix/outage/verify.py. Detection took 200.51 s and recovery detection took 57.23 s in this run. [Lab 06](../labs/zabbix/triggers/README.md) explains the rule. Notification delivery remains untested.
+The read-only SQL and UI showed zero recorded alerts for the incident. The only trigger action was disabled at review time. Historical rule status and external delivery remain unverified.
