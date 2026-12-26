@@ -1,5 +1,7 @@
 # Zabbix 8.0 LTS | Product review 01
 
+[Final synthesis and lab evidence](summary.md) · [Summary diagram](summary.png) · [Editable source](summary.svg)
+
 24 December 2026 · [Capstone scope](../../scope.md) · [Boards and reproduction](boards.md)
 
 **Decision this review supports.** Use Zabbix as a reference for operating a monitoring system and as a candidate for a configurable comparator. Keep the capstone independent of its infrastructure. Test whether showing the behavior of comparable devices alongside a device's own history helps an administrator decide what deserves attention.

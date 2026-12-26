@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="660">
+<rect width="1160" height="660" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="17" fill="#98efcf">PRODUCT REVIEW 01    /    ZABBIX 8.0.1    /    LABS 01–11</text>
+<text x="44" y="99" font-size="38" font-weight="bold">What should an operator see?</text>
+<text x="44" y="143" font-size="19">Three ways a correct number can leave out part of the story</text>
+<g fill="#203e52"><rect x="44" y="179" width="1072" height="124" rx="12"/><rect x="44" y="322" width="1072" height="124" rx="12"/><rect x="44" y="465" width="1072" height="124" rx="12"/></g>
+<g font-size="22" font-weight="bold">
+<text x="66" y="220">01   Sample coverage</text><text x="66" y="363">02   Incident duration</text><text x="66" y="506">03   Traffic peaks</text>
+</g>
+<g font-size="17">
+<text x="66" y="256">11 successful checks</text><text x="66" y="399">One controlled interruption</text><text x="66" y="542">Same 180 seconds of traffic</text>
+<text x="376" y="219">17 h 03 min between samples</text>
+<path d="M383 255h200" stroke="#ffca9d" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="378" cy="255" r="5" fill="#ffca9d"/>
+<path d="M590 255h150" stroke="#98efcf" stroke-width="10" stroke-dasharray="9 5"/>
+<text x="375" y="364">Stopped</text><text x="375" y="410">Problem</text>
+<path d="M463 359h215" stroke="#ffca9d" stroke-width="14"/><path d="M675 405h63" stroke="#98efcf" stroke-width="14"/>
+<text x="375" y="507">1 s</text><text x="375" y="551">10 s</text>
+<path d="M436 501h283" stroke="#ffca9d" stroke-width="14"/><path d="M436 545h28.8" stroke="#98efcf" stroke-width="14"/>
+<text x="797" y="222" fill="#98efcf">Show gaps beside status</text><text x="797" y="256">No samples during the gap</text>
+<text x="797" y="365" fill="#98efcf">Show both intervals</text><text x="797" y="399">203.35 s stopped, 60.07 s open</text>
+<text x="797" y="508" fill="#98efcf">Label the averaging window</text><text x="797" y="542">4.646 vs 0.472 Mbps</text>
+<text x="44" y="631">Local observations from Labs 04, 07 and 11. Sample spacing in the first row is schematic.</text>
+</g></g></svg>

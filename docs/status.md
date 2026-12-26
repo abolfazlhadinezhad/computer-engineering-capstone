@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 11](../labs/zabbix/windows/README.md) compared six aggregation widths. Next, shift the five-second boundaries on the same trace and check how sensitive the peak is to alignment.
+[Zabbix review complete](reviews/zabbix/summary.md). Defer further window experiments. Proposed next step is a focused review of Zeek connection records for endpoint identity, direction, time and volume.
 
 ## Verification
 
-Run python labs/zabbix/windows/analyze.py. All six partitions preserved the byte total. The ten-second peak was 89.83% lower than the one-second peak. The source of the bursts remains unknown.
+The archived incident replays and rate calculations passed. All six aggregation widths preserved the total. The single-host evidence cannot establish intrusion detection accuracy or research novelty.

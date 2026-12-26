@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Zabbix synthesis · Findings from all eleven labs and research implications](docs/reviews/zabbix/summary.md)
+
 - [Lab 11 · Traffic aggregation and peak visibility](labs/zabbix/windows/README.md)
 
 - [Lab 10 · Independent receive-rate validation](labs/zabbix/rate/README.md)
