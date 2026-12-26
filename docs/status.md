@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 09](../labs/zabbix/discovery/README.md) traced one eth0 item. For Lab 10, compare two timed byte-counter readings with the receive rate over the same interval on the isolated stack.
+[Lab 10](../labs/zabbix/rate/README.md) compared one eth0 interval. Next, compare short and long aggregation windows offline using the archived counter data.
 
 ## Verification
 
-The live agent returned lo and eth0. UI and SQL confirmed the rule, prototype, generated item and preprocessing. Two archived rates were found. Independent verification from matching raw counters remains open.
+Run python labs/zabbix/rate/compare.py. The independent rate differed by 0.01144% and the Zabbix value fell inside the timestamp bounds. One window cannot establish general accuracy.

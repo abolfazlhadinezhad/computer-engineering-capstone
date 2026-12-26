@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Lab 10 · Independent receive-rate validation](labs/zabbix/rate/README.md)
+
 - [Lab 09 · Interface discovery and receive rate](labs/zabbix/discovery/README.md)
 
 - [Lab 08 · Problem recovery and notification evidence](labs/zabbix/actions/README.md)
