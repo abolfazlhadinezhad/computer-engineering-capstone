@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 08](../labs/zabbix/actions/README.md) traced problem 9 to recovery 10. For Lab 09, inspect how one Linux discovery rule and its prototype produced a host item from [Lab 05](../labs/zabbix/templates/README.md).
+[Lab 09](../labs/zabbix/discovery/README.md) traced one eth0 item. For Lab 10, compare two timed byte-counter readings with the receive rate over the same interval on the isolated stack.
 
 ## Verification
 
-The read-only SQL and UI showed zero recorded alerts for the incident. The only trigger action was disabled at review time. Historical rule status and external delivery remain unverified.
+The live agent returned lo and eth0. UI and SQL confirmed the rule, prototype, generated item and preprocessing. Two archived rates were found. Independent verification from matching raw counters remains open.

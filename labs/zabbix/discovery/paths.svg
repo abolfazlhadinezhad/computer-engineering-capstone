@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="470">
+<rect width="1080" height="470" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="40" y="46" font-size="16" fill="#98efcf">LAB 09    /    ZABBIX    /    LINUX NETWORK INTERFACE DISCOVERY</text>
+<text x="40" y="96" font-size="34" font-weight="bold">One agent response, two paths to eth0</text>
+<text x="40" y="139" font-size="20">Source 71820    /    net.if.get    /    every 3 minutes</text>
+<path d="M338 230h63l-10 -9m10 9 -10 9 M678 230h63l-10 -9m10 9 -10 9 M338 369h63l-10 -9m10 9 -10 9 M678 369h63l-10 -9m10 9 -10 9" stroke="white" stroke-width="3" fill="none"/>
+<g fill="#98efcf"><rect x="40" y="176" width="296" height="108" rx="10"/><rect x="410" y="176" width="266" height="108" rx="10"/><rect x="750" y="176" width="290" height="108" rx="10"/></g>
+<g fill="#ffca9d"><rect x="40" y="315" width="296" height="108" rx="10"/><rect x="410" y="315" width="266" height="108" rx="10"/><rect x="750" y="315" width="290" height="108" rx="10"/></g>
+<g text-anchor="middle" fill="#102536" font-size="20">
+<g font-weight="bold">
+<text x="188" y="219">Rule 66354</text><text x="543" y="219">Prototype 66371</text><text x="895" y="219">Item 72262</text>
+<text x="188" y="357">Values 72258</text><text x="543" y="357">Rate conversion</text><text x="895" y="357">History for 72262</text></g>
+<text x="188" y="254">$.config   /   exclude lo</text><text x="543" y="254">{#IFNAME} = eth0</text><text x="895" y="254">net.if.get.in["eth0"]</text>
+<text x="188" y="392">eth0   /   $.in.bytes</text><text x="543" y="392">bytes per second × 8</text><text x="895" y="392">470,536 bps</text>
+</g></g></svg>

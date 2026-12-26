@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Lab 09 · Interface discovery and receive rate](labs/zabbix/discovery/README.md)
+
 - [Lab 08 · Problem recovery and notification evidence](labs/zabbix/actions/README.md)
 
 - [Lab 07 · Controlled agent interruption and recovery](labs/zabbix/outage/README.md)
