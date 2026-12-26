@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Lab 11 · Traffic aggregation and peak visibility](labs/zabbix/windows/README.md)
+
 - [Lab 10 · Independent receive-rate validation](labs/zabbix/rate/README.md)
 
 - [Lab 09 · Interface discovery and receive rate](labs/zabbix/discovery/README.md)

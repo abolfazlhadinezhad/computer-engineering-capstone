@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Lab 10](../labs/zabbix/rate/README.md) compared one eth0 interval. Next, compare short and long aggregation windows offline using the archived counter data.
+[Lab 11](../labs/zabbix/windows/README.md) compared six aggregation widths. Next, shift the five-second boundaries on the same trace and check how sensitive the peak is to alignment.
 
 ## Verification
 
-Run python labs/zabbix/rate/compare.py. The independent rate differed by 0.01144% and the Zabbix value fell inside the timestamp bounds. One window cannot establish general accuracy.
+Run python labs/zabbix/windows/analyze.py. All six partitions preserved the byte total. The ten-second peak was 89.83% lower than the one-second peak. The source of the bursts remains unknown.
