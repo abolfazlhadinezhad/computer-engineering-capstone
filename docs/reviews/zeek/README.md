@@ -56,3 +56,5 @@ python -c "import json; r=json.load(open('docs/reviews/zeek/example.json')); ass
 [Step 4 · Behavioral features by device and connection role](features.md)
 
 [Step 5 · New destinations and insufficient history](novelty.md)
+
+[Step 6 · Review findings and data requirements](summary.md) · [Diagram](summary.png) · [Editable source](summary.svg)

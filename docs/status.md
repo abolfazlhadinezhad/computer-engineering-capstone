@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zeek step 5](reviews/zeek/novelty.md) compared destinations across two synthetic windows. Next, summarize which fields and coverage evidence a real connection source must supply before adopting these features.
+[Zeek review](reviews/zeek/summary.md) completed. Proposed next step is one offline check of a known local exchange against an actual Zeek connection record before deciding on integration.
 
 ## Verification
 
-Run python -B docs/reviews/zeek/novelty.py. Complete coverage yielded one seen, one new and two insufficient-history pairs. Prior coverage was assumed. No live detection was tested.
+All four Zeek offline checks passed. Device identity and collection coverage depend on independent evidence. No Zeek deployment or live detection was tested.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

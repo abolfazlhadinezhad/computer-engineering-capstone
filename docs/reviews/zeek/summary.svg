@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510">
+<rect width="1120" height="510" rx="18" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">ZEEK    /    REVIEW 02    /    SYNTHETIC REPLAY</text>
+<text x="44" y="100" font-size="35" font-weight="bold">Is this destination new for device A?</text>
+<g fill="#203e52"><rect x="44" y="144" width="322" height="125" rx="12"/><rect x="399" y="144" width="322" height="125" rx="12"/><rect x="754" y="144" width="322" height="125" rx="12"/></g>
+<g text-anchor="middle" font-size="18">
+<g fill="#98efcf" font-weight="bold">
+<text x="205" y="182">Connection</text><text x="560" y="182">Inventory</text><text x="915" y="182">Prior observations</text></g>
+<text x="205" y="219">192.0.2.10 to 203.0.113.7</text><text x="205" y="246">at second 145</text>
+<text x="560" y="219">A holds the address</text><text x="560" y="246">until second 150</text>
+<text x="915" y="219">Two earlier destinations</text><text x="915" y="246">Neither matches</text>
+<g font-size="26"><text x="382" y="216">+</text><text x="737" y="216">+</text></g>
+<text x="560" y="322" font-size="22">Did the source cover the prior window?</text>
+<path d="M560 335v17H287v20m273 -20h273v20" fill="none" stroke="#90aabb" stroke-width="2"/>
+<rect x="44" y="372" width="486" height="94" rx="12" fill="#98efcf"/><rect x="590" y="372" width="486" height="94" rx="12" fill="#ffca9d"/>
+<g fill="#102536"><text x="287" y="409">Complete coverage assumed</text><text x="287" y="441" font-weight="bold">New relative to the prior window</text>
+<text x="833" y="409">Coverage missing or uncertain</text><text x="833" y="441" font-weight="bold">Withhold the novelty claim</text></g></g></g></svg>

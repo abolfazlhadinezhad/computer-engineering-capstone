@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Zeek synthesis · Evidence required for device profiles](docs/reviews/zeek/summary.md)
+
 - [Zeek · Device behavior features](docs/reviews/zeek/features.md) · [New destinations and insufficient history](docs/reviews/zeek/novelty.md)
 
 - [Zeek · Reading one connection summary](docs/reviews/zeek/README.md) · [Published TCP example and missing fields](docs/reviews/zeek/fields.md) · [Device identity and traffic direction](docs/reviews/zeek/directions.md)
