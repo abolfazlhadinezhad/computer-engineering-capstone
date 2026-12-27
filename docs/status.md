@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zeek step 1](reviews/zeek/README.md) examined a synthetic connection record after the [Zabbix review](reviews/zabbix/summary.md). Next, check one documented Zeek output example for missing fields and direction before proposing an input schema.
+[Zeek step 2](reviews/zeek/fields.md) compared a published TCP entry with our synthetic example. Next, work through endpoint ownership and direction for one internal connection before proposing a schema.
 
 ## Verification
 
-The example totals 49,200 payload bytes across a minute boundary. Allocation by minute remains unknown. No Zeek deployment or live capture was performed.
+Run python docs/reviews/zeek/verify_fields.py. The selected figures give 372 payload bytes and 908 IP bytes. Locality was unspecified. No live capture was performed.

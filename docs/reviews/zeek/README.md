@@ -48,3 +48,5 @@ Run from the repository root with Python 3. This checks the arithmetic and bound
 ```powershell
 python -c "import json; r=json.load(open('docs/reviews/zeek/example.json')); assert r['orig_bytes']+r['resp_bytes']==49200; assert r['ts']%60==59.5 and (r['ts']+r['duration'])%60==1.5"
 ```
+
+[Step 2 · Compare with a published TCP entry and distinguish absent fields from zero](fields.md)

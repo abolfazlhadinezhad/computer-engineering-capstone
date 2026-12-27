@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520">
+<rect width="1120" height="520" rx="18" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">ZEEK    /    CONN.LOG    /    DOCUMENTED TCP EXAMPLE    /    SF</text>
+<text x="44" y="100" font-size="36" font-weight="bold">One conversation, two byte totals</text>
+<text x="44" y="146" font-size="19">Originator to responder</text>
+<text x="580" y="146" font-size="19">Responder to originator</text>
+<rect x="44" y="169" width="357.3" height="45" fill="#ffca9d"/>
+<rect x="44" y="169" width="69.3" height="45" fill="#98efcf"/>
+<rect x="580" y="169" width="459.9" height="45" fill="#ffca9d"/>
+<rect x="580" y="169" width="265.5" height="45" fill="#98efcf"/>
+<g font-size="18">
+<text x="44" y="249">77 payload bytes   /   397 IP bytes   /   6 packets</text>
+<text x="580" y="249">295 payload bytes   /   511 IP bytes   /   4 packets</text>
+<rect x="44" y="286" width="16" height="16" fill="#98efcf"/><text x="72" y="300">Payload</text>
+<rect x="200" y="286" width="16" height="16" fill="#ffca9d"/><text x="228" y="300">Difference from IP total</text>
+<text x="580" y="300">372 payload bytes within 908 IP bytes</text>
+<rect x="44" y="345" width="1032" height="135" rx="14" fill="#203e52"/>
+<text x="69" y="386" font-weight="bold" fill="#98efcf">Explicit zero</text><text x="69" y="425">missed_bytes = 0</text><text x="69" y="454">No content gap reported</text>
+<text x="575" y="386" font-weight="bold" fill="#ffca9d">Absent fields</text><text x="575" y="425">local_orig and local_resp</text><text x="575" y="454">Neither endpoint is explicitly tagged as local</text>
+</g></g></svg>
