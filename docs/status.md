@@ -25,8 +25,8 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zabbix review complete](reviews/zabbix/summary.md). Defer further window experiments. Proposed next step is a focused review of Zeek connection records for endpoint identity, direction, time and volume.
+[Zeek step 1](reviews/zeek/README.md) examined a synthetic connection record after the [Zabbix review](reviews/zabbix/summary.md). Next, check one documented Zeek output example for missing fields and direction before proposing an input schema.
 
 ## Verification
 
-The archived incident replays and rate calculations passed. All six aggregation widths preserved the total. The single-host evidence cannot establish intrusion detection accuracy or research novelty.
+The example totals 49,200 payload bytes across a minute boundary. Allocation by minute remains unknown. No Zeek deployment or live capture was performed.

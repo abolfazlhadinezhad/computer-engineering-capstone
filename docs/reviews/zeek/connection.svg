@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510">
+<rect width="1120" height="510" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">ZEEK    /    CONN.LOG    /    SYNTHETIC TCP EXAMPLE</text>
+<text x="44" y="101" font-size="36" font-weight="bold">Who sent the bytes, and when?</text>
+<rect x="44" y="148" width="294" height="121" rx="14" fill="#98efcf"/>
+<rect x="782" y="148" width="294" height="121" rx="14" fill="#ffca9d"/>
+<g text-anchor="middle" font-size="21">
+<g fill="#102536">
+<text x="191" y="195" font-weight="bold">Originator</text><text x="191" y="234">192.0.2.10:51324</text>
+<text x="929" y="195" font-weight="bold">Responder</text><text x="929" y="234">198.51.100.20:443</text></g>
+<text x="560" y="168" fill="#98efcf">1,200 payload bytes</text>
+<path d="M360 187H760l-14 -10m14 10 -14 10" fill="none" stroke="#98efcf" stroke-width="3"/>
+<path d="M760 228H360l14 -10m-14 10 14 10" fill="none" stroke="#ffca9d" stroke-width="3"/>
+<text x="560" y="262" fill="#ffca9d">48,000 payload bytes</text>
+<path d="M120 374H1000" stroke="#547080" stroke-width="2"/>
+<path d="M280 374H840" stroke="#98efcf" stroke-width="12"/>
+<path d="M420 319V400" stroke="#ffca9d" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="420" y="307" font-size="17">Minute boundary</text>
+<text x="280" y="420" font-size="17">11:09:59.500</text><text x="420" y="420" font-size="17">11:10:00</text><text x="840" y="420" font-size="17">11:10:01.500 UTC</text>
+<text x="560" y="476" font-size="20">The two-second total is known. The byte split across the two minutes is unknown.</text>
+</g></g></svg>

@@ -1,0 +1,14 @@
+{
+  "ts": 1798283399.5,
+  "uid": "CExample01",
+  "id.orig_h": "192.0.2.10",
+  "id.orig_p": 51324,
+  "id.resp_h": "198.51.100.20",
+  "id.resp_p": 443,
+  "proto": "tcp",
+  "duration": 2.0,
+  "orig_bytes": 1200,
+  "resp_bytes": 48000,
+  "conn_state": "SF",
+  "missed_bytes": 0
+}
