@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510">
+<rect width="1120" height="510" rx="18" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">DOCKER DESKTOP   /   CAPSTONE-ZEEK   /   PERSISTENT LAB</text>
+<text x="44" y="98" font-size="35" font-weight="bold">How the dashboard runs a local experiment</text>
+<g fill="#203e52"><rect x="44" y="143" width="356" height="251" rx="14"/><rect x="720" y="143" width="356" height="251" rx="14"/></g>
+<g font-size="20" text-anchor="middle">
+<text x="222" y="193" font-size="25" fill="#98efcf">dashboard</text>
+<text x="222" y="239">127.0.0.1:18082</text><text x="222" y="280">Run button and history</text><text x="222" y="321">Read-only result access</text><text x="222" y="362">No capture access</text>
+<text x="898" y="193" font-size="25" fill="#ffca9d">zeek</text>
+<text x="898" y="239">Loopback only</text><text x="898" y="280">1   Exchange and capture</text><text x="898" y="321">2   Analyze offline</text><text x="898" y="362">3   Verify and save</text>
+<text x="560" y="212">Run marker</text><text x="560" y="341">Verified record</text>
+<path d="M425 235h270l-14 -9m14 9 -14 9" stroke="#98efcf" stroke-width="3" fill="none"/>
+<path d="M695 304H425l14 -9m-14 9 14 9" stroke="#ffca9d" stroke-width="3" fill="none"/>
+<text x="560" y="458">Shared files carry requests and results. The worker has no external network interface.</text>
+</g></g></svg>

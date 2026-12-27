@@ -15,6 +15,8 @@ with socket.socket(socket.AF_PACKET, socket.SOCK_RAW, socket.htons(0x0800)) as c
     capture.bind(("lo", 0x0800))
     capture.settimeout(0.3)
     with socket.socket() as listener, socket.socket() as sender:
+        for sock in (listener, sender):
+            sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         listener.settimeout(3)
         sender.settimeout(3)
         listener.bind(server)

@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Zeek persistent dashboard · Docker Desktop visual guide](labs/zeek/console.md)
+
 - [Zeek practical lab 01 · Isolated exchange and offline verification](labs/zeek/README.md)
 
 - [Zeek synthesis · Evidence required for device profiles](docs/reviews/zeek/summary.md)

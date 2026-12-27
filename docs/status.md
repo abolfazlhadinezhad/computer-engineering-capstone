@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zeek lab 01](../labs/zeek/README.md) verified directional payload. Proposed next step is a focused Suricata review of what rule alerts add to connection summaries, without another Zeek lab.
+[Persistent Zeek dashboard](../labs/zeek/console.md) is available in Docker Desktop under capstone-zeek. Proposed next step is a focused Suricata review of what rule alerts add to connection summaries.
 
 ## Verification
 
-Two isolated exchanges matched 128 request and 1,024 reply bytes. Run python labs/zeek/verify.py labs/zeek/observed.json. The service was absent and production device identity remains untested.
+Four fixed local exchanges passed. Both services retained history across stop and start. No Windows reboot or live monitoring was tested. The browser dashboard is local only.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

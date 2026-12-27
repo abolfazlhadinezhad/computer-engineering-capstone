@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeek · Connection lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#142838;font:15px/1.5 system-ui}main,nav{max-width:1130px;margin:auto;padding:0 24px}header,.flow{background:#102536;color:white}nav,.line,.nodes,.cards{display:flex;align-items:center;justify-content:space-between;gap:16px}nav{height:66px}nav b{font-size:19px}nav b:before{content:'◈';color:#87efca;margin-right:10px}#state{color:#98efcf}h1{font-size:32px;letter-spacing:-1px;margin:0}h2{font-size:18px;margin:0}p{margin:4px 0;color:#586b7a}.line{margin:28px 0 20px}button,a{background:#126155;color:white;border:0;border-radius:8px;padding:12px 19px;font:600 14px system-ui;cursor:pointer;text-decoration:none}button:disabled{opacity:.55;cursor:wait}.flow,article,section{border-radius:14px;padding:22px 26px}.nodes{margin:26px 0 10px}.nodes b{font:18px monospace;display:block;margin-top:6px}.nodes small,.flow span{color:#bfd1de}.arrows{flex:1;text-align:center;max-width:410px;font-weight:600;color:#98efcf}.arrows div{border-bottom:2px solid;position:relative;padding:4px}.arrows div:after{content:'';position:absolute;right:0;bottom:-6px;border:5px solid transparent;border-left:9px solid;border-right:0}.arrows div+div{color:#ffca9d;margin-top:10px}.arrows div+div:after{left:0;right:auto;transform:rotate(180deg)}.cards{margin:16px 0}article,section{background:white;border:1px solid #dfe6ea}article{flex:1;color:#586b7a}article b{display:block;color:#102536;font-size:26px}section{margin-bottom:18px}pre{overflow:auto;background:#edf3f6;padding:14px;border-radius:8px}summary{cursor:pointer;font-weight:600}select{font:14px system-ui;border:1px solid #ccd7df;padding:9px;border-radius:7px;max-width:100%}a{background:#e2f5ee;color:#126155}footer{margin:16px 0 32px;color:#586b7a}#notice{color:#924417}
+@media(max-width:800px){.nodes,.line{flex-direction:column;align-items:stretch}.arrows{max-width:none}.cards{display:grid;grid-template-columns:1fr 1fr}article{padding:10px}nav{font-size:12px}nav b{font-size:16px}}
+</style>
+<header><nav><b>Zeek / Connection lab</b><span id="state" role="status">Connecting…</span></nav></header>
+<main><div class="line"><div><h1>Loopback experiment</h1><p>One local request and response. No external traffic.</p></div><button id="run" disabled>▶ &nbsp; Run experiment</button></div>
+<p id="notice" role="alert"></p>
+<div class="flow"><div class="nodes" style="margin:0"><h2>Verified connection</h2><span id="time"></span></div>
+<div class="nodes"><div><small>ORIGINATOR · CLIENT</small><b id="src"></b></div>
+<div class="arrows"><div id="sent"></div><div id="reply"></div></div>
+<div><small>RESPONDER · SERVER</small><b id="dst"></b></div></div></div>
+<div class="cards"><article>Payload bytes<b id="payload"></b></article><article>Internet Protocol bytes<b id="ip"></b></article><article>Packets<b id="packets"></b></article><article>Duration<b id="duration"></b></article></div>
+<section><div class="line" style="margin:0 0 15px"><h2 id="history">Run history</h2><select id="pick" aria-label="Select run"></select><a id="download" download="connection.json">Download record</a></div>
+<p>TCP · Transmission Control Protocol &nbsp; / &nbsp; SF · Normal establishment and termination</p>
+<p id="service"></p><hr style="border:1px solid #edf2f5;margin:18px 0">
+<details><summary>Inspect raw Zeek record</summary><pre id="raw"></pre></details></section>
+<footer>Local teaching dashboard · Latest 30 verified runs · Times in your local time zone</footer></main>
+<script>
+const el=id=>document.getElementById(id), put=(id,t)=>el(id).textContent=t
+let rows=[],url,latest
+function show(){
+ const entry=rows.find(x=>x.key===el('pick').value)
+ if(!entry)return
+ const r=entry.record
+ put('src',r['id.orig_h']+':'+r['id.orig_p']);put('dst',r['id.resp_h']+':'+r['id.resp_p'])
+ put('time',new Date(r.ts*1000).toLocaleString('en-GB'))
+ put('sent',r.orig_bytes+' bytes · request');put('reply',r.resp_bytes+' bytes · response')
+ put('payload',(r.orig_bytes+r.resp_bytes).toLocaleString('en-US'))
+ put('ip',(r.orig_ip_bytes+r.resp_ip_bytes).toLocaleString('en-US'))
+ put('packets',r.orig_pkts+r.resp_pkts);put('duration',Math.round(r.duration*1e6)+' µs')
+ put('service','Service: '+(r.service??'unreported')+'   ·   Missed bytes: '+r.missed_bytes)
+ const data=JSON.stringify(r,null,2);put('raw',data)
+ if(url)URL.revokeObjectURL(url)
+ el('download').href=url=URL.createObjectURL(new Blob([data],{type:'application/json'}))
+}
+async function refresh(){
+ try{
+ const d=await (await fetch('/results')).json()
+ put('state',(d.version||'Zeek')+' · '+d.state)
+ el('run').disabled=!['idle','failed'].includes(d.state)
+ put('notice',d.state==='failed'?'Experiment failed. See the zeek container logs.':d.state==='offline'?'Worker offline. Showing saved results.':'')
+ if(d.rows[0]?.key!==latest){
+ latest=d.rows[0]?.key;rows=d.rows
+ el('pick').replaceChildren(...rows.map((x,i)=>new Option('#'+(d.count-i)+'   ·   '+new Date(x.record.ts*1000).toLocaleString('en-GB'),x.key)))
+ put('history','Run history ('+d.count+')');show()
+ }
+ }catch{put('state','Dashboard unavailable');el('run').disabled=true}
+}
+el('pick').onchange=show
+el('run').onclick=async()=>{el('run').disabled=true;put('state','Requesting run…')
+ try{const res=await fetch('/run',{method:'POST',headers:{'X-Lab':'repeat'}});if(!res.ok)throw Error();await refresh()}catch{put('notice','Run request failed. Check Docker logs.')}}
+refresh();setInterval(refresh,2000)
+</script></html>

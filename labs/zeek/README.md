@@ -1,5 +1,7 @@
 # Zeek practical lab 01 | Can we trust direction and payload counts?
 
+[Persistent Docker Compose dashboard and visual guide](console.md) · [Open local lab](http://127.0.0.1:18082/)
+
 27 December 2026 · Starting revision 7887c92 · Windows, Docker Desktop engine 29.8.1, Linux containers, Python 3.13.18 and Zeek 9.0.2
 
 **Result.** In two isolated runs, one Transmission Control Protocol (TCP) connection carried a 128-byte request and a 1,024-byte reply. The receiver on each side verified the exact content. Zeek reported both payload counts correctly. This checks the [proposed source](../../docs/reviews/zeek/summary.md) for a single controlled case.

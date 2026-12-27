@@ -1,0 +1,32 @@
+name: capstone-zeek
+x-base: &base
+  restart: unless-stopped
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  read_only: true
+  tmpfs: [/tmp]
+  pids_limit: 64
+  init: true
+services:
+  zeek:
+    <<: *base
+    image: zeek/zeek@sha256:3e411089767bdcb3c5e6c07c1326d8bbad95a7a5515c7fc345ca48373ca66366
+    network_mode: none
+    cap_add: [NET_RAW]
+    entrypoint: [python3, -Bu, /lab/worker.py]
+    volumes:
+      - ./worker.py:/lab/worker.py:ro
+      - ./exchange.py:/lab/exchange.py:ro
+      - ./verify.py:/labs/zeek/verify.py:ro
+      - ../../docs/reviews/zeek/verify_fields.py:/docs/reviews/zeek/verify_fields.py:ro
+      - ./runs/console:/data
+      - ./runs/queue:/queue
+  dashboard:
+    <<: *base
+    image: python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+    command: [python, -Bu, /web/server.py]
+    ports: ["127.0.0.1:18082:8080"]
+    volumes:
+      - ./web:/web:ro
+      - ./runs/console/public:/results:ro
+      - ./runs/queue:/queue
