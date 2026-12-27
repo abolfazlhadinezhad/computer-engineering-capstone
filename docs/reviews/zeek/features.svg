@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="490">
+<rect width="1080" height="490" rx="18" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">ZEEK    /    SYNTHETIC EXAMPLE    /    SECONDS 100 TO 140, END EXCLUDED</text>
+<text x="44" y="99" font-size="35" font-weight="bold">Two records each, different roles</text>
+<g font-size="18"><text x="44" y="159">Device</text><text x="250" y="159">Originator</text><text x="505" y="159">Responder</text><text x="758" y="159">Distinct destinations</text></g>
+<g fill="#203e52"><rect x="44" y="184" width="992" height="80" rx="10"/><rect x="44" y="280" width="992" height="80" rx="10"/></g>
+<g font-size="25" font-weight="bold"><text x="70" y="233">A</text><text x="70" y="329">B</text>
+<text x="250" y="233">2</text><text x="250" y="329">0</text>
+<text x="505" y="233">0</text><text x="505" y="329">2</text>
+<text x="758" y="233">2</text><text x="758" y="329">0</text></g>
+<path d="M288 224h130 M796 224h130" stroke="#98efcf" stroke-width="16"/>
+<path d="M543 320h130" stroke="#ffca9d" stroke-width="16"/>
+<text x="44" y="413" font-size="19">A initiated connections to B and the external service. B appeared only as a responder.</text>
+<text x="44" y="452" font-size="18" fill="#98efcf">One local endpoint had no known owner and was kept out of both profiles.</text>
+</g></svg>

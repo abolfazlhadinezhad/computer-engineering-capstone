@@ -52,3 +52,5 @@ python -c "import json; r=json.load(open('docs/reviews/zeek/example.json')); ass
 [Step 2 · Compare with a published TCP entry and distinguish absent fields from zero](fields.md)
 
 [Step 3 · Device identity, direction and double counting](directions.md)
+
+[Step 4 · Behavioral features by device and connection role](features.md)

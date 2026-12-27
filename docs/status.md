@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zeek step 3](reviews/zeek/directions.md) reconciled internal and boundary traffic in four synthetic connections. Proposed next step is to assess which device behavior features can be derived reliably from these records.
+[Zeek step 4](reviews/zeek/features.md) separated initiated records, responder appearances and distinct destinations. Next, distinguish previously unseen destinations from devices with insufficient history using two ordered windows.
 
 ## Verification
 
-Run python docs/reviews/zeek/directions.py. The checks reconcile 7,000 payload bytes with 11,000 local endpoint bytes and 3,000 boundary bytes. Live device attribution remains untested.
+Run python -B docs/reviews/zeek/features.py. The synthetic example passed boundary, repeat and ownership checks. Python is proposed for analytics. Production language and performance remain open.
 
 Explain abbreviations on first use and give the documented meaning of status codes.
