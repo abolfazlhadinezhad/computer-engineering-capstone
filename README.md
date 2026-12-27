@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Zeek practical lab 01 · Isolated exchange and offline verification](labs/zeek/README.md)
+
 - [Zeek synthesis · Evidence required for device profiles](docs/reviews/zeek/summary.md)
 
 - [Zeek · Device behavior features](docs/reviews/zeek/features.md) · [New destinations and insufficient history](docs/reviews/zeek/novelty.md)

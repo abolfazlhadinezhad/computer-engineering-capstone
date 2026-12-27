@@ -3,3 +3,6 @@
 
 # Per-machine lab credentials
 /labs/zabbix/.env
+
+# Private loopback capture and generated logs
+/labs/zeek/runs/

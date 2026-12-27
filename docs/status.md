@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zeek review](reviews/zeek/summary.md) completed. Proposed next step is one offline check of a known local exchange against an actual Zeek connection record before deciding on integration.
+[Zeek lab 01](../labs/zeek/README.md) verified directional payload. Proposed next step is a focused Suricata review of what rule alerts add to connection summaries, without another Zeek lab.
 
 ## Verification
 
-All four Zeek offline checks passed. Device identity and collection coverage depend on independent evidence. No Zeek deployment or live detection was tested.
+Two isolated exchanges matched 128 request and 1,024 reply bytes. Run python labs/zeek/verify.py labs/zeek/observed.json. The service was absent and production device identity remains untested.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

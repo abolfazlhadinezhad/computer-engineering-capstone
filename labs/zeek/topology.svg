@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510">
+<rect width="1120" height="510" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">ZEEK    /    PRACTICAL LAB 01    /    DOCKER DESKTOP    /    27 DEC 2026</text>
+<text x="44" y="100" font-size="36" font-weight="bold">One local exchange, two isolated containers</text>
+<rect x="44" y="139" width="1032" height="161" rx="12" fill="#203e52"/>
+<text x="68" y="174" font-size="18">01    Python 3.13.18    /    Loopback only    /    No published ports</text>
+<rect x="68" y="197" width="270" height="78" rx="10" fill="#98efcf"/>
+<rect x="782" y="197" width="270" height="78" rx="10" fill="#ffca9d"/>
+<g text-anchor="middle" font-size="18">
+<g fill="#102536"><text x="203" y="227">Client</text><text x="203" y="255">127.0.0.2:41000</text><text x="917" y="227">Server</text><text x="917" y="255">127.0.0.1:18080</text></g>
+<text x="560" y="207" fill="#98efcf">128 bytes</text><text x="560" y="276" fill="#ffca9d">1,024 bytes</text>
+<path d="M360 221h400l-12 -7m12 7 -12 7" fill="none" stroke="#98efcf" stroke-width="2"/>
+<path d="M760 248H360l12 -7m-12 7 12 7" fill="none" stroke="#ffca9d" stroke-width="2"/>
+<path d="M560 300v52l-8 -10m8 10 8 -10" fill="none" stroke="white" stroke-width="2"/>
+<text x="720" y="334">Private file   /   10 frames</text></g>
+<rect x="44" y="360" width="1032" height="112" rx="12" fill="#203e52"/>
+<text x="68" y="402" font-size="21" font-weight="bold">02    Zeek 9.0.2    /    Offline file analysis</text>
+<text x="68" y="441" font-size="19">local.pcap     →     conn.log     →     1 connection     →     Python verification on the host</text>
+</g></svg>
