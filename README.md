@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Suricata · What a rule alert adds to a connection summary](docs/reviews/suricata/README.md)
+
 - [Zeek persistent dashboard · Docker Desktop visual guide](labs/zeek/console.md)
 
 - [Zeek practical lab 01 · Isolated exchange and offline verification](labs/zeek/README.md)

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="570" viewBox="0 0 1120 570">
+<rect width="1120" height="570" rx="20" fill="#10223b"/>
+<g font-family="Segoe UI, sans-serif" fill="#f3f8ff">
+<text x="44" y="46" font-size="16" letter-spacing="3" fill="#74e4cf">SURICATA    /    01     •     PREDICTION ONLY</text>
+<text x="44" y="100" font-size="38" font-weight="700">Same byte counts, different evidence</text>
+<text x="44" y="138" font-size="20">Two separate replays   •   Same endpoints   •   One test condition   •   No blocking</text>
+<text x="44" y="202" fill="#acd1f3" font-size="19">Request content</text>
+<text x="313" y="202" fill="#acd1f3" font-size="19">Zeek payload totals</text>
+<text x="582" y="202" fill="#acd1f3" font-size="19">Contains “capstone”?</text>
+<text x="851" y="202" fill="#acd1f3" font-size="19">Expected alert</text>
+<g transform="translate(44 220)"><g transform="translate(0 0)">
+<rect width="225" height="96" rx="13" fill="#233e60"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="white">capstone × 16</text>
+<text x="18" y="73" font-size="16" fill="#c6def6">A   /   Lab input</text>
+<path d="M230 48h33m-9 -8 9 8 -9 8" stroke="#90c2ec" fill="none" stroke-width="2"/></g><g transform="translate(269 0)">
+<rect width="225" height="96" rx="13" fill="#233e60"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="white">128 / 1,024</text>
+<text x="18" y="73" font-size="16" fill="#c6def6">Request / reply bytes</text>
+</g><g transform="translate(538 0)">
+<rect width="225" height="96" rx="13" fill="#233e60"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="white">Yes</text>
+<text x="18" y="73" font-size="16" fill="#c6def6">Read original traffic</text>
+<path d="M230 48h33m-9 -8 9 8 -9 8" stroke="#90c2ec" fill="none" stroke-width="2"/></g><g transform="translate(807 0)">
+<rect width="225" height="96" rx="13" fill="#79ebcf"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="#10223b">Marker found</text>
+<text x="18" y="73" font-size="16" fill="#10223b">For this rule only</text>
+</g></g><g transform="translate(44 342)"><g transform="translate(0 0)">
+<rect width="225" height="96" rx="13" fill="#233e60"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="white">notebook × 16</text>
+<text x="18" y="73" font-size="16" fill="#c6def6">B   /   Control</text>
+<path d="M230 48h33m-9 -8 9 8 -9 8" stroke="#90c2ec" fill="none" stroke-width="2"/></g><g transform="translate(269 0)">
+<rect width="225" height="96" rx="13" fill="#233e60"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="white">128 / 1,024</text>
+<text x="18" y="73" font-size="16" fill="#c6def6">Request / reply bytes</text>
+</g><g transform="translate(538 0)">
+<rect width="225" height="96" rx="13" fill="#233e60"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="white">No</text>
+<text x="18" y="73" font-size="16" fill="#c6def6">Read original traffic</text>
+<path d="M230 48h33m-9 -8 9 8 -9 8" stroke="#90c2ec" fill="none" stroke-width="2"/></g><g transform="translate(807 0)">
+<rect width="225" height="96" rx="13" fill="#233e60"/>
+<text x="18" y="41" font-weight="600" font-size="23" fill="white">None</text>
+<text x="18" y="73" font-size="16" fill="#c6def6">For this rule only</text>
+</g></g>
+<path d="M44 471H1076" stroke="#416182"/>
+<text x="44" y="507" font-size="20" fill="#74e4cf">Both tools read traffic independently. Byte counts cannot tell us which word was sent.</text>
+<text x="44" y="538" font-size="18">Both examples are benign. A match tells us the marker was visible, not that an attack occurred.</text>
+</g></svg>

@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Persistent Zeek dashboard](../labs/zeek/console.md) is available in Docker Desktop under capstone-zeek. Proposed next step is a focused Suricata review of what rule alerts add to connection summaries.
+[Suricata step 1](reviews/suricata/README.md) compares a marker alert with byte totals. Next, annotate one published Suricata alert and distinguish rule action from packet verdict.
 
 ## Verification
 
-Four fixed local exchanges passed. Both services retained history across stop and start. No Windows reboot or live monitoring was tested. The browser dashboard is local only.
+The synthetic marker check passed. Suricata has not been run. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
 
 Explain abbreviations on first use and give the documented meaning of status codes.
