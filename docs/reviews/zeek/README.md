@@ -54,3 +54,5 @@ python -c "import json; r=json.load(open('docs/reviews/zeek/example.json')); ass
 [Step 3 · Device identity, direction and double counting](directions.md)
 
 [Step 4 · Behavioral features by device and connection role](features.md)
+
+[Step 5 · New destinations and insufficient history](novelty.md)

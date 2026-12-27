@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zeek step 4](reviews/zeek/features.md) separated initiated records, responder appearances and distinct destinations. Next, distinguish previously unseen destinations from devices with insufficient history using two ordered windows.
+[Zeek step 5](reviews/zeek/novelty.md) compared destinations across two synthetic windows. Next, summarize which fields and coverage evidence a real connection source must supply before adopting these features.
 
 ## Verification
 
-Run python -B docs/reviews/zeek/features.py. The synthetic example passed boundary, repeat and ownership checks. Python is proposed for analytics. Production language and performance remain open.
+Run python -B docs/reviews/zeek/novelty.py. Complete coverage yielded one seen, one new and two insufficient-history pairs. Prior coverage was assumed. No live detection was tested.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

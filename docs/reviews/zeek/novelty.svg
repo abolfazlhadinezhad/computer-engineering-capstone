@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="552">
+<rect width="1140" height="552" rx="20" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">ZEEK    /    SYNTHETIC REPLAY    /    COMPLETE PRIOR WINDOW ASSUMED</text>
+<text x="44" y="101" font-size="35" font-weight="bold">Is this destination new for this device?</text>
+<g font-size="18">
+<text x="44" y="159">Device</text><text x="160" y="159">Prior starts   [100, 140)</text><text x="477" y="159">Current starts   [140, 180)</text><text x="795" y="159">Result per destination</text>
+<g fill="#203e52"><rect x="44" y="181" width="1052" height="108" rx="12"/><rect x="44" y="302" width="1052" height="69" rx="12"/><rect x="44" y="384" width="1052" height="69" rx="12"/></g>
+<g font-size="23" font-weight="bold"><text x="73" y="244">A</text><text x="73" y="345">B</text><text x="73" y="427">C</text></g>
+<text x="160" y="222">198.51.100.8</text><text x="160" y="263">192.0.2.20</text>
+<text x="160" y="343">Responder only</text><text x="160" y="425">No prior records</text>
+<text x="477" y="222">198.51.100.8</text><text x="477" y="263">203.0.113.7   (twice)</text>
+<text x="477" y="343">198.51.100.8</text><text x="477" y="425">198.51.100.8</text>
+<path d="M296 215H449l-10 -7m10 7 -10 7" fill="none" stroke="#98efcf" stroke-width="2"/>
+<text x="795" y="222" fill="#98efcf">Seen previously</text><text x="795" y="263" fill="#ffca9d">New to this window</text>
+<text x="795" y="343">Insufficient history</text><text x="795" y="425">Insufficient history</text>
+<text x="44" y="502">At second 150, C takes over A’s address. The address moves, but A’s history stays with A.</text>
+</g></g></svg>
