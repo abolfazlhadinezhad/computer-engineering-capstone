@@ -1,0 +1,6 @@
+[
+  {"ts": 100, "id.orig_h": "192.0.2.10", "id.resp_h": "192.0.2.20", "orig_bytes": 1000, "resp_bytes": 3000},
+  {"ts": 110, "id.orig_h": "192.0.2.10", "id.resp_h": "198.51.100.8", "orig_bytes": 200, "resp_bytes": 1800},
+  {"ts": 120, "id.orig_h": "198.51.100.8", "id.resp_h": "192.0.2.20", "orig_bytes": 500, "resp_bytes": 100},
+  {"ts": 130, "id.orig_h": "192.0.2.30", "id.resp_h": "198.51.100.8", "orig_bytes": 50, "resp_bytes": 350}
+]

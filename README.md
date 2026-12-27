@@ -6,7 +6,7 @@
 
 ## Project records
 
-- [Zeek · Reading one connection summary](docs/reviews/zeek/README.md) · [Published TCP example and missing fields](docs/reviews/zeek/fields.md)
+- [Zeek · Reading one connection summary](docs/reviews/zeek/README.md) · [Published TCP example and missing fields](docs/reviews/zeek/fields.md) · [Device identity and traffic direction](docs/reviews/zeek/directions.md)
 
 - [Zabbix synthesis · Findings from all eleven labs and research implications](docs/reviews/zabbix/summary.md)
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630">
+<rect width="1120" height="630" rx="18" fill="#102536"/>
+<g font-family="Arial" fill="#f1f7f9">
+<text x="44" y="46" font-size="16" fill="#98efcf">ZEEK    /    SYNTHETIC EXERCISE    /    FOUR CONNECTIONS</text>
+<text x="44" y="101" font-size="36" font-weight="bold">Count each transfer once</text>
+<rect x="44" y="140" width="544" height="337" rx="14" fill="#203e52"/>
+<text x="68" y="177" font-size="19">Local network   /   192.0.2.0/24</text>
+<g fill="#98efcf"><rect x="68" y="206" width="220" height="68" rx="8"/><rect x="68" y="376" width="220" height="68" rx="8"/></g>
+<rect x="340" y="289" width="224" height="68" rx="8" fill="#f1f7f9"/>
+<rect x="867" y="206" width="210" height="238" rx="12" fill="#ffca9d"/>
+<g text-anchor="middle" font-size="18">
+<g fill="#102536">
+<text x="178" y="232">Device A</text><text x="178" y="257">192.0.2.10</text>
+<text x="178" y="403">Device B</text><text x="178" y="428">192.0.2.20</text>
+<text x="452" y="315">Owner unknown</text><text x="452" y="340">192.0.2.30</text>
+<text x="972" y="314">External service</text><text x="972" y="343">198.51.100.8</text>
+</g>
+<path d="M92 282v84l-7 -10m7 10 7 -10 M256 366v-84l-7 10m7 -10 7 10" stroke="#98efcf" stroke-width="2" fill="none"/>
+<text x="176" y="312">A sends 1,000</text><text x="176" y="344">B sends 3,000</text>
+<path d="M298 251h555l-10 -7m10 7 -10 7 M853 271H298l10 -7m-10 7 10 7 M600 323h253l-10 -7m10 7 -10 7 M853 343H600l10 -7m-10 7 10 7 M298 396h555l-10 -7m10 7 -10 7 M853 416H298l10 -7m-10 7 10 7" fill="none" stroke="#ffca9d" stroke-width="2"/>
+<text x="722" y="232">200 out  /  1,800 in</text><text x="722" y="309">50 out  /  350 in</text><text x="722" y="381">100 out  /  500 in</text>
+</g>
+<text x="44" y="535" font-size="25" fill="#98efcf">4,000 internal + 2,650 inbound + 350 outbound = 7,000 payload bytes</text>
+<text x="44" y="583" font-size="19">Local endpoint totals include each internal byte twice. Only 3,000 bytes crossed the boundary.</text>
+</g></svg>

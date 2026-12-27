@@ -25,8 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Zeek step 2](reviews/zeek/fields.md) compared a published TCP entry with our synthetic example. Next, work through endpoint ownership and direction for one internal connection before proposing a schema.
+[Zeek step 3](reviews/zeek/directions.md) reconciled internal and boundary traffic in four synthetic connections. Proposed next step is to assess which device behavior features can be derived reliably from these records.
 
 ## Verification
 
-Run python docs/reviews/zeek/verify_fields.py. The selected figures give 372 payload bytes and 908 IP bytes. Locality was unspecified. No live capture was performed.
+Run python docs/reviews/zeek/directions.py. The checks reconcile 7,000 payload bytes with 11,000 local endpoint bytes and 3,000 boundary bytes. Live device attribution remains untested.
+
+Explain abbreviations on first use and give the documented meaning of status codes.
