@@ -78,4 +78,4 @@ There are seven internal boundaries between eight bytes. Each can be cut or left
 
 This is a deterministic correctness check on one known window. It does not simulate acknowledgements, sequence wraparound, real capture loss, inspection scheduling or Suricata's internal storage. No Suricata binary or capture was used. A future sensor lab must independently validate the rule and compare actual logs.
 
-**Implication for our project.** Keep incomplete observations distinct from complete nonmatches. A missing alert alone cannot establish either outcome. Next, inspect the published records for one flow and identify which application transaction actually belongs with the alert.
+**Implication for our project.** Keep incomplete observations distinct from complete nonmatches. A missing alert alone cannot establish either outcome. Continue to [step 5, correlating five published records](events.md).

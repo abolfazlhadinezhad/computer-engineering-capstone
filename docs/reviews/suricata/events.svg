@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="740" font-family="Segoe UI, sans-serif">
+<rect width="1120" height="740" fill="#10223b"/>
+<text x="44" y="46" font-size="17" fill="#78ead2">SURICATA    /    05      •      PUBLISHED EXAMPLE     /     8.0.2</text>
+
+<text x="44" y="102" font-size="37" fill="#eef6ff">Five records, one flow, three observed transaction IDs</text>
+
+<rect x="44" y="146" width="1032" height="103" rx="14" fill="#214565"/>
+<text x="68" y="187" font-size="24" fill="#78ead2">FLOW    /    1676750115612680</text>
+<text x="68" y="224" font-size="20" fill="#b4cff3">One summary for the whole flow</text>
+<text x="710" y="189" font-size="28" fill="#eef6ff">3,630,504 bytes</text>
+<text x="710" y="224" font-size="19" fill="#b4cff3">Count once across both directions</text>
+
+<path d="M560 249V319M209 319H911M209 319V351M560 319V351M911 319V351" stroke="#79d9cc" stroke-width="2" fill="none"/>
+<text x="44" y="293" font-size="19" fill="#b4cff3">Group by transaction within this flow</text>
+
+<g transform="translate(44 351)"><rect width="330" height="199" rx="14" fill="#203c5c"/>
+<text x="20" y="35" font-size="17" fill="#78ead2">TRANSACTION   0</text>
+<text x="20" y="78" font-size="27" fill="#eef6ff">http  +  fileinfo</text>
+<text x="20" y="113" font-size="20" fill="#b4cff3">Packet 70</text>
+<text x="20" y="148" font-size="19" fill="#eef6ff">Same time, distinct records</text>
+<text x="20" y="178" font-size="19" fill="#b4cff3">Keep both</text>
+</g><g transform="translate(395 351)"><rect width="330" height="199" rx="14" fill="#203c5c"/>
+<text x="20" y="35" font-size="17" fill="#78ead2">TRANSACTION   1</text>
+<text x="20" y="78" font-size="27" fill="#eef6ff">alert</text>
+<text x="20" y="113" font-size="20" fill="#b4cff3">Packet 130</text>
+<text x="20" y="148" font-size="19" fill="#eef6ff">Embedded web context</text>
+<text x="20" y="178" font-size="19" fill="#b4cff3">No separate web row here</text>
+</g><g transform="translate(746 351)"><rect width="330" height="199" rx="14" fill="#203c5c"/>
+<text x="20" y="35" font-size="17" fill="#78ead2">TRANSACTION   3</text>
+<text x="20" y="78" font-size="27" fill="#eef6ff">anomaly</text>
+<text x="20" y="113" font-size="20" fill="#b4cff3">Packet 2878</text>
+<text x="20" y="148" font-size="19" fill="#eef6ff">Response pairing failed</text>
+<text x="20" y="178" font-size="19" fill="#b4cff3">Keep separate from alert</text>
+</g>
+<text x="44" y="606" font-size="23" fill="#ffd08a">Counting trap    /    The alert already describes part of this flow.</text>
+
+<text x="44" y="654" font-size="26" fill="#eef6ff">3,630,504   +   9,660   =   3,640,164 bytes</text>
+<text x="619" y="654" font-size="23" fill="#ffd08a">Overcount: 9,660 bytes</text>
+
+<text x="44" y="701" font-size="20" fill="#b4cff3">Use the flow summary for volume. Keep the alert snapshot for context.</text>
+</svg>

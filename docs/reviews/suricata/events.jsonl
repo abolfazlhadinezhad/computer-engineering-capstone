@@ -1,0 +1,5 @@
+{"timestamp":"2023-09-18T06:13:41.532140+0000","flow_id":1676750115612680,"event_type":"alert","pcap_cnt":130,"tx_id":1,"alert":{"signature_id":2045001},"flow":{"start":"2023-09-18T06:13:33.324862+0000","bytes_toserver":1616,"bytes_toclient":8044},"http":{"length":5362,"status":200}}
+{"timestamp":"2023-09-18T06:13:33.903924+0000","flow_id":1676750115612680,"event_type":"fileinfo","pcap_cnt":70,"http":{"length":212,"status":200},"fileinfo":{"tx_id":0,"size":137}}
+{"timestamp":"2023-09-18T06:13:33.903924+0000","flow_id":1676750115612680,"event_type":"http","pcap_cnt":70,"tx_id":0,"http":{"length":212,"status":200}}
+{"timestamp":"2023-09-18T06:13:58.882971+0000","flow_id":1676750115612680,"event_type":"anomaly","pcap_cnt":2878,"tx_id":3,"anomaly":{"event":"UNABLE_TO_MATCH_RESPONSE_TO_REQUEST"}}
+{"timestamp":"2023-09-18T06:13:21.216460+0000","flow_id":1676750115612680,"event_type":"flow","flow":{"start":"2023-09-18T06:13:33.324862+0000","end":"2023-09-18T06:14:13.752399+0000","bytes_toserver":3536402,"bytes_toclient":94102,"alerted":true}}

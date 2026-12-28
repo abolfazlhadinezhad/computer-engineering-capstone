@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Suricata · Correlating five event records without counting bytes twice](docs/reviews/suricata/events.md)
+
 - [Suricata · Packet processing and stream reassembly](docs/reviews/suricata/stream.md)
 
 - [Suricata · Rule anatomy and a finite-state content check](docs/reviews/suricata/marker.md)
