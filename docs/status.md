@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata step 1](reviews/suricata/README.md) compares a marker alert with byte totals. Next, annotate one published Suricata alert and distinguish rule action from packet verdict.
+[Suricata step 2](reviews/suricata/alert.md) separates flow direction, alert action and packet verdict. Next, map the benign marker example to a rule header and options.
 
 ## Verification
 
-The synthetic marker check passed. Suricata has not been run. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
+Checked the published example's timing, reversed endpoints and missing verdict interpretation offline. Suricata has not been run. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

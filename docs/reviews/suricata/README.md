@@ -67,4 +67,4 @@ The two counters cannot distinguish A from B. A content test can, provided the b
 - [Suricata event format](https://docs.suricata.io/en/suricata-8.0.2/output/eve/eve-json-format.html) documents flow correlation, alert fields and packet verdicts.
 - [Zeek connection fields](https://docs.zeek.org/en/stable/scripts/base/protocols/conn/main.zeek.html) defines the byte counters.
 
-Next, annotate one published alert. Identify which fields belong to the flow, which describe the rule and whether a final packet verdict is available.
+Continue to [step 2, reading a published alert](alert.md).

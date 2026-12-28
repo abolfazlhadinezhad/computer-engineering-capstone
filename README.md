@@ -6,7 +6,7 @@
 
 ## Project records
 
-- [Suricata · What a rule alert adds to a connection summary](docs/reviews/suricata/README.md)
+- [Suricata · What a rule alert adds to a connection summary](docs/reviews/suricata/README.md) · [Reading a published alert](docs/reviews/suricata/alert.md)
 
 - [Zeek persistent dashboard · Docker Desktop visual guide](labs/zeek/console.md)
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" font-family="Segoe UI, sans-serif" fill="#eff5ff">
+<rect width="1080" height="650" fill="#10223b"/>
+<text x="44" y="46" font-size="17" letter-spacing="3" fill="#76e6cd">SURICATA   /   02     •     PUBLISHED EXAMPLE     /     8.0.2</text>
+<text x="44" y="104" font-size="39" font-weight="700">Who started the flow? Who sent the alerting packet?</text>
+<text x="44" y="147" font-size="21">Flow 1676750115612680   /   Transaction 1   /   Packet 130   /   Endpoint aliases</text>
+<g transform="translate(44 201)"><rect width="230" height="156" rx="18" fill="#223f62"/><text x="26" y="50" font-size="28" font-weight="600">A   Client</text><text x="26" y="88" font-size="21">Port 49175</text><text x="26" y="126" font-size="19" fill="#8adace">Flow source</text></g><g transform="translate(806 201)"><rect width="230" height="156" rx="18" fill="#223f62"/><text x="26" y="50" font-size="28" font-weight="600">B   Server</text><text x="26" y="88" font-size="21">Port 35361</text><text x="26" y="126" font-size="19" fill="#8adace">Event source</text></g>
+<g font-size="20" text-anchor="middle">
+<text x="540" y="215">Flow orientation   /   06:13:33.324862</text>
+<path d="M296 240H780l-14 -10m14 10 -14 10" stroke="#afcff9" stroke-width="4" fill="none"/>
+<text x="540" y="279" fill="#afcff9">8.207278 seconds later</text>
+<path d="M780 310H296l14 -10m-14 10 14 10" stroke="#73ebcd" stroke-width="4" fill="none"/>
+<text x="540" y="350">Alert to_client   /   06:13:41.532140</text></g>
+<g transform="translate(44 403)"><rect width="318" height="147" rx="15" fill="#1b3453"/><text x="22" y="36" font-size="16" letter-spacing="2" fill="#b3d5fc">RULE MATCH</text><text x="22" y="83" font-size="29" font-weight="600" fill="#76e6cd">2045001  /  rev 1</text><text x="22" y="121" font-size="20">Severity 1</text></g><g transform="translate(381 403)"><rect width="318" height="147" rx="15" fill="#1b3453"/><text x="22" y="36" font-size="16" letter-spacing="2" fill="#b3d5fc">ALERT ACTION</text><text x="22" y="83" font-size="29" font-weight="600" fill="#76e6cd">allowed</text><text x="22" y="121" font-size="20">This rule did not block</text></g><g transform="translate(718 403)"><rect width="318" height="147" rx="15" fill="#1b3453"/><text x="22" y="36" font-size="16" letter-spacing="2" fill="#b3d5fc">PACKET VERDICT</text><text x="22" y="83" font-size="29" font-weight="600" fill="#fdcd83">Unknown</text><text x="22" y="121" font-size="20">No verdict in this record</text></g>
+<text x="44" y="608" font-size="21">A rule match alone cannot establish packet delivery or a compromised client.</text>
+</svg>
