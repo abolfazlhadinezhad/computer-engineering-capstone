@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="780" font-family="Segoe UI, sans-serif">
+<rect width="1120" height="780" fill="#10223b"/>
+<text x="44" y="46" font-size="17" fill="#78ead2">SURICATA    /    06      •      SYNTHETIC EXAMPLE     /     1,000 FLOWS</text>
+
+<text x="44" y="105" font-size="42" fill="#eef6ff">Same 99% accuracy. Different threats detected.</text>
+
+<text x="44" y="150" font-size="21" fill="#b4cff3">Each square is one of ten labeled threats. Both scenarios also include 990 benign flows.</text>
+
+<text x="44" y="219" font-size="23" fill="#eef6ff">Silent baseline</text>
+
+<rect x="277" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="330" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="383" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="436" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="489" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="542" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="595" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="648" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="701" y="191" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="754" y="191" width="38" height="38" rx="6" fill="#ffd08a"/>
+<text x="825" y="219" font-size="22" fill="#ffd08a">0 found  /  10 missed</text>
+<text x="44" y="287" font-size="23" fill="#eef6ff">Example detector</text>
+
+<rect x="277" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="330" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="383" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="436" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="489" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="542" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="595" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="648" y="259" width="38" height="38" rx="6" fill="#78ead2"/><rect x="701" y="259" width="38" height="38" rx="6" fill="#ffd08a"/><rect x="754" y="259" width="38" height="38" rx="6" fill="#ffd08a"/>
+<text x="825" y="287" font-size="22" fill="#78ead2">8 found  /  2 missed</text>
+
+<path d="M44 337H1076" stroke="#446281"/>
+<text x="44" y="386" font-size="26" fill="#eef6ff">Example detector   /   One decision per flow</text>
+
+<text x="356" y="437" font-size="20" fill="#b4cff3">Alert present</text>
+<text x="734" y="437" font-size="20" fill="#b4cff3">No alert</text>
+
+<text x="44" y="516" font-size="23" fill="#eef6ff">Threat   (10)</text>
+<text x="44" y="618" font-size="23" fill="#eef6ff">Benign   (990)</text>
+
+<g transform="translate(299 455)">
+<rect width="382" height="91" rx="12" fill="#18484d"/>
+<text x="26" y="57" font-size="34" fill="#78ead2">8</text>
+<text x="117" y="54" font-size="22" fill="#eef6ff">True positive</text>
+</g><g transform="translate(693 455)">
+<rect width="382" height="91" rx="12" fill="#483a35"/>
+<text x="26" y="57" font-size="34" fill="#ffd08a">2</text>
+<text x="117" y="54" font-size="22" fill="#eef6ff">False negative</text>
+</g><g transform="translate(299 557)">
+<rect width="382" height="91" rx="12" fill="#483a35"/>
+<text x="26" y="57" font-size="34" fill="#ffd08a">8</text>
+<text x="117" y="54" font-size="22" fill="#eef6ff">False positive</text>
+</g><g transform="translate(693 557)">
+<rect width="382" height="91" rx="12" fill="#18484d"/>
+<text x="26" y="57" font-size="34" fill="#78ead2">982</text>
+<text x="117" y="54" font-size="22" fill="#eef6ff">True negative</text>
+</g>
+<text x="44" y="706" font-size="24" fill="#78ead2">Precision   8 / 16 = 50%</text>
+<text x="412" y="706" font-size="24" fill="#78ead2">Recall   8 / 10 = 80%</text>
+<text x="774" y="706" font-size="24" fill="#ffd08a">False positive rate   0.81%</text>
+
+<text x="44" y="750" font-size="19" fill="#b4cff3">17 alert rows cover 16 distinct flows. A second alert on one threat does not add another detection.</text>
+</svg>

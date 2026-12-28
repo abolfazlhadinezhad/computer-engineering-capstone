@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata step 5](reviews/suricata/events.md) links five published records and flags a timing inconsistency. Next, separate rule matches from verified incidents and examine false positives and missed detections with labeled examples.
+[Suricata step 6](reviews/suricata/metrics.md) contrasts two synthetic detectors with equal accuracy. Next, compare what Zabbix, Zeek and Suricata can establish about one device and where independent labels remain necessary.
 
 ## Verification
 
-All 120 record orders gave the same transaction groups and flow volume offline. Suricata has not run locally. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
+Synthetic counts, duplicate handling and undefined metrics checked offline. No Suricata performance was measured. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

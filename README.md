@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Suricata · False alarms, missed threats and evaluation metrics](docs/reviews/suricata/metrics.md)
+
 - [Suricata · Correlating five event records without counting bytes twice](docs/reviews/suricata/events.md)
 
 - [Suricata · Packet processing and stream reassembly](docs/reviews/suricata/stream.md)
