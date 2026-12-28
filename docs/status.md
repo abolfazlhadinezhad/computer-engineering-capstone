@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata step 3](reviews/suricata/marker.md) maps the marker to one rule. Next, trace how Suricata processes a packet and reassembles a stream when the marker spans two segments.
+[Suricata step 4](reviews/suricata/stream.md) traces a split marker through packet processing. Next, correlate published alert, application and flow records while preserving transaction boundaries.
 
 ## Verification
 
-Ten offline model cases passed. Suricata has not parsed or run the rule. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
+The offline model passed seven stream cases and all 128 marker partitions in forward and reverse order. Suricata has not parsed or run the rule. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

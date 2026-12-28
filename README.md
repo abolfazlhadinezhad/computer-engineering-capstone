@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Suricata · Packet processing and stream reassembly](docs/reviews/suricata/stream.md)
+
 - [Suricata · Rule anatomy and a finite-state content check](docs/reviews/suricata/marker.md)
 
 - [Suricata · What a rule alert adds to a connection summary](docs/reviews/suricata/README.md) · [Reading a published alert](docs/reviews/suricata/alert.md)

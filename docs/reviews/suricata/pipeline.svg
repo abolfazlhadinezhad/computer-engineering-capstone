@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" font-family="Segoe UI, sans-serif">
+<rect width="1120" height="760" fill="#10223b"/>
+<text x="44" y="48" font-size="17" font-weight="600" fill="#78ead2">SURICATA    /    04A     •     OFFLINE TEACHING EXAMPLE</text>
+<text x="44" y="103" font-size="38" font-weight="700" fill="white">From captured packets to logged evidence</text>
+<text x="44" y="147" font-size="20" font-weight="400" fill="#b4cff3">Logical work for one established TCP flow   /   Arrows show data dependencies, not separate threads.</text>
+<g transform="translate(44 192)"><rect width="310" height="174" rx="14" fill="#203c5c"/>
+<text x="21" y="37" font-size="17" font-weight="600" fill="#78ead2">01   CAPTURE</text>
+<text x="21" y="82" font-size="24" font-weight="600" fill="white">Read packet records</text>
+<text x="21" y="121" font-size="19" font-weight="400" fill="#b4cff3">Preserve time and bytes.</text>
+<text x="21" y="148" font-size="19" font-weight="400" fill="#b4cff3">Input: a saved capture</text>
+</g>
+<g transform="translate(356 279) rotate(0)"><path d="M0 0h46l-10 -8m10 8 -10 8" stroke="#78ead2" stroke-width="3" fill="none"/></g><g transform="translate(405 192)"><rect width="310" height="174" rx="14" fill="#203c5c"/>
+<text x="21" y="37" font-size="17" font-weight="600" fill="#78ead2">02   DECODE</text>
+<text x="21" y="82" font-size="24" font-weight="600" fill="white">Read headers</text>
+<text x="21" y="121" font-size="19" font-weight="400" fill="#b4cff3">Extract addresses, ports</text>
+<text x="21" y="148" font-size="19" font-weight="400" fill="#b4cff3">and sequence numbers.</text>
+</g>
+<g transform="translate(717 279) rotate(0)"><path d="M0 0h46l-10 -8m10 8 -10 8" stroke="#78ead2" stroke-width="3" fill="none"/></g><g transform="translate(766 192)"><rect width="310" height="174" rx="14" fill="#203c5c"/>
+<text x="21" y="37" font-size="17" font-weight="600" fill="#78ead2">03   FLOW</text>
+<text x="21" y="82" font-size="24" font-weight="600" fill="white">Find shared state</text>
+<text x="21" y="121" font-size="19" font-weight="400" fill="#b4cff3">Associate both directions</text>
+<text x="21" y="148" font-size="19" font-weight="400" fill="#b4cff3">with one conversation.</text>
+</g>
+<g transform="translate(921 384) rotate(90)"><path d="M0 0h46l-10 -8m10 8 -10 8" stroke="#78ead2" stroke-width="3" fill="none"/></g><g transform="translate(766 449)"><rect width="310" height="174" rx="14" fill="#203c5c"/>
+<text x="21" y="37" font-size="17" font-weight="600" fill="#78ead2">04   STREAM</text>
+<text x="21" y="82" font-size="24" font-weight="600" fill="white">Order payload bytes</text>
+<text x="21" y="121" font-size="19" font-weight="400" fill="#b4cff3">Track each direction and</text>
+<text x="21" y="148" font-size="19" font-weight="400" fill="#b4cff3">retain gaps in the data.</text>
+</g>
+<g transform="translate(764 536) rotate(180)"><path d="M0 0h46l-10 -8m10 8 -10 8" stroke="#78ead2" stroke-width="3" fill="none"/></g><g transform="translate(405 449)"><rect width="310" height="174" rx="14" fill="#203c5c"/>
+<text x="21" y="37" font-size="17" font-weight="600" fill="#78ead2">05   DETECTION</text>
+<text x="21" y="82" font-size="24" font-weight="600" fill="white">Check candidates</text>
+<text x="21" y="121" font-size="19" font-weight="400" fill="#b4cff3">Use stream bytes or</text>
+<text x="21" y="148" font-size="19" font-weight="400" fill="#b4cff3">parsed application fields.</text>
+</g>
+<g transform="translate(403 536) rotate(180)"><path d="M0 0h46l-10 -8m10 8 -10 8" stroke="#78ead2" stroke-width="3" fill="none"/></g><g transform="translate(44 449)"><rect width="310" height="174" rx="14" fill="#203c5c"/>
+<text x="21" y="37" font-size="17" font-weight="600" fill="#78ead2">06   OUTPUT</text>
+<text x="21" y="82" font-size="24" font-weight="600" fill="white">Record evidence</text>
+<text x="21" y="121" font-size="19" font-weight="400" fill="#b4cff3">Configured logs can show</text>
+<text x="21" y="148" font-size="19" font-weight="400" fill="#b4cff3">alerts and flow summaries.</text>
+</g>
+<text x="44" y="411" font-size="19" font-weight="400" fill="#ffd08a">Application parsing can supply structured fields when a protocol is recognized.</text>
+<text x="44" y="680" font-size="21" font-weight="400" fill="#78ead2">Offline autofp example: capture and decode hand packets to flow workers through queues.</text>
+<text x="44" y="720" font-size="20" font-weight="400" fill="#b4cff3">The marker rule searches stream bytes. It does not require an application protocol label.</text>
+</svg>

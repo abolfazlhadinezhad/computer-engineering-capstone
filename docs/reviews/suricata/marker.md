@@ -73,4 +73,4 @@ python -B docs/reviews/suricata/marker.py
 
 Expected last line: `10 cases passed`. Each case checks the reported outcome and compares the automaton with Python byte containment. A changed rule requires manual model review. A failed case reports the case name. Passing validates these examples only. No Suricata syntax check, packet replay, accuracy measurement or benchmark has taken place.
 
-**Next question.** If one segment ends in `cap` and the next begins with `stone`, neither isolated segment contains the word. What data reaches the detector after stream reassembly?
+Continue to [step 4, following a marker split across two segments](stream.md).

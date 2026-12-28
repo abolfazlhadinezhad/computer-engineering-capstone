@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" font-family="Segoe UI, sans-serif">
+<rect width="1120" height="760" fill="#10223b"/>
+<text x="44" y="48" font-size="17" font-weight="600" fill="#78ead2">SURICATA    /    04B     •     OFFLINE TEACHING EXAMPLE</text>
+<text x="44" y="103" font-size="38" font-weight="700" fill="white">Rebuild by byte position, not arrival order</text>
+<text x="44" y="149" font-size="20" font-weight="400" fill="#b4cff3">One direction   /   Eight expected bytes   /   Relative offsets from the first byte of this example</text>
+<text x="400" y="210" font-size="19" font-weight="400" fill="#b4cff3">0</text>
+<text x="488" y="210" font-size="19" font-weight="400" fill="#b4cff3">1</text>
+<text x="576" y="210" font-size="19" font-weight="400" fill="#b4cff3">2</text>
+<text x="664" y="210" font-size="19" font-weight="400" fill="#b4cff3">3</text>
+<text x="752" y="210" font-size="19" font-weight="400" fill="#b4cff3">4</text>
+<text x="840" y="210" font-size="19" font-weight="400" fill="#b4cff3">5</text>
+<text x="928" y="210" font-size="19" font-weight="400" fill="#b4cff3">6</text>
+<text x="1016" y="210" font-size="19" font-weight="400" fill="#b4cff3">7</text>
+<text x="44" y="210" font-size="16" font-weight="400" fill="#b4cff3">RELATIVE OFFSET</text>
+<text x="44" y="260" font-size="23" font-weight="600" fill="white">First arrival</text>
+<text x="44" y="289" font-size="18" font-weight="400" fill="#b4cff3">stone at offset 3</text>
+<rect x="370" y="230" width="72" height="72" rx="12" fill="#203c5c" stroke="#ffd08a" stroke-dasharray="5 5"/>
+<text x="397" y="277" font-size="30" font-weight="600" fill="#ffd08a">?</text>
+<rect x="458" y="230" width="72" height="72" rx="12" fill="#203c5c" stroke="#ffd08a" stroke-dasharray="5 5"/>
+<text x="485" y="277" font-size="30" font-weight="600" fill="#ffd08a">?</text>
+<rect x="546" y="230" width="72" height="72" rx="12" fill="#203c5c" stroke="#ffd08a" stroke-dasharray="5 5"/>
+<text x="573" y="277" font-size="30" font-weight="600" fill="#ffd08a">?</text>
+<rect x="634" y="230" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="661" y="277" font-size="30" font-weight="600" fill="white">s</text>
+<rect x="722" y="230" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="749" y="277" font-size="30" font-weight="600" fill="white">t</text>
+<rect x="810" y="230" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="837" y="277" font-size="30" font-weight="600" fill="white">o</text>
+<rect x="898" y="230" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="925" y="277" font-size="30" font-weight="600" fill="white">n</text>
+<rect x="986" y="230" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="1013" y="277" font-size="30" font-weight="600" fill="white">e</text>
+<text x="44" y="363" font-size="23" font-weight="600" fill="white">Second arrival</text>
+<text x="44" y="392" font-size="18" font-weight="400" fill="#b4cff3">cap at offset 0</text>
+<rect x="370" y="333" width="72" height="72" rx="12" fill="#78ead2" />
+<text x="397" y="380" font-size="30" font-weight="600" fill="#10223b">c</text>
+<rect x="458" y="333" width="72" height="72" rx="12" fill="#78ead2" />
+<text x="485" y="380" font-size="30" font-weight="600" fill="#10223b">a</text>
+<rect x="546" y="333" width="72" height="72" rx="12" fill="#78ead2" />
+<text x="573" y="380" font-size="30" font-weight="600" fill="#10223b">p</text>
+<rect x="634" y="333" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="661" y="380" font-size="30" font-weight="600" fill="white">s</text>
+<rect x="722" y="333" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="749" y="380" font-size="30" font-weight="600" fill="white">t</text>
+<rect x="810" y="333" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="837" y="380" font-size="30" font-weight="600" fill="white">o</text>
+<rect x="898" y="333" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="925" y="380" font-size="30" font-weight="600" fill="white">n</text>
+<rect x="986" y="333" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="1013" y="380" font-size="30" font-weight="600" fill="white">e</text>
+<text x="44" y="466" font-size="23" font-weight="600" fill="white">Separate case</text>
+<text x="44" y="495" font-size="18" font-weight="400" fill="#b4cff3">Missing byte at offset 3</text>
+<rect x="370" y="436" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="397" y="483" font-size="30" font-weight="600" fill="white">c</text>
+<rect x="458" y="436" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="485" y="483" font-size="30" font-weight="600" fill="white">a</text>
+<rect x="546" y="436" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="573" y="483" font-size="30" font-weight="600" fill="white">p</text>
+<rect x="634" y="436" width="72" height="72" rx="12" fill="#203c5c" stroke="#ffd08a" stroke-dasharray="5 5"/>
+<text x="661" y="483" font-size="30" font-weight="600" fill="#ffd08a">?</text>
+<rect x="722" y="436" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="749" y="483" font-size="30" font-weight="600" fill="white">t</text>
+<rect x="810" y="436" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="837" y="483" font-size="30" font-weight="600" fill="white">o</text>
+<rect x="898" y="436" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="925" y="483" font-size="30" font-weight="600" fill="white">n</text>
+<rect x="986" y="436" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="1013" y="483" font-size="30" font-weight="600" fill="white">e</text>
+<text x="44" y="569" font-size="23" font-weight="600" fill="white">After gap fills</text>
+<text x="44" y="598" font-size="18" font-weight="400" fill="#b4cff3">s arrives at offset 3</text>
+<rect x="370" y="539" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="397" y="586" font-size="30" font-weight="600" fill="white">c</text>
+<rect x="458" y="539" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="485" y="586" font-size="30" font-weight="600" fill="white">a</text>
+<rect x="546" y="539" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="573" y="586" font-size="30" font-weight="600" fill="white">p</text>
+<rect x="634" y="539" width="72" height="72" rx="12" fill="#78ead2" />
+<text x="661" y="586" font-size="30" font-weight="600" fill="#10223b">s</text>
+<rect x="722" y="539" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="749" y="586" font-size="30" font-weight="600" fill="white">t</text>
+<rect x="810" y="539" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="837" y="586" font-size="30" font-weight="600" fill="white">o</text>
+<rect x="898" y="539" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="925" y="586" font-size="30" font-weight="600" fill="white">n</text>
+<rect x="986" y="539" width="72" height="72" rx="12" fill="#203c5c" />
+<text x="1013" y="586" font-size="30" font-weight="600" fill="white">e</text>
+<text x="44" y="676" font-size="21" font-weight="400" fill="#ffd08a">A missing position stays unknown. Joining the visible fragments would erase the gap.</text>
+<text x="44" y="719" font-size="20" font-weight="400" fill="#b4cff3">Green cells mark newly filled positions. The complete word can now be checked.</text>
+</svg>
