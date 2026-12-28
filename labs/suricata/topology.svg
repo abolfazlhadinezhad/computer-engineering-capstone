@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="730" font-family="Segoe UI, sans-serif">
+<rect width="1160" height="730" fill="#10223b"/>
+<text x="44" y="46" font-size="17" fill="#78ead2">SURICATA    /    LAB 01      •      DOCKER COMPOSE</text>
+
+<text x="44" y="103" font-size="40" fill="#eef6ff">Two captures, one rule, no live monitoring</text>
+
+<text x="44" y="150" font-size="21" fill="#b4cff3">capstone-suricata   /   Browser access on this computer only</text>
+
+<g transform="translate(44 200)"><rect width="322" height="276" rx="14" fill="#203c5c"/>
+<text x="20" y="41" font-size="18" fill="#78ead2">01   FIXTURES</text>
+<text x="20" y="89" font-size="24" fill="#eef6ff">Generate once</text>
+<text x="20" y="135" font-size="19" fill="#b4cff3">Network: none</text>
+<text x="20" y="170" font-size="19" fill="#b4cff3">Loopback capture only</text>
+<text x="20" y="205" font-size="19" fill="#b4cff3">Write two local files</text>
+<text x="20" y="243" font-size="19" fill="#ffd08a">Exit code 0 is expected</text>
+
+<path d="M326 140h44l-9 -8m9 8 -9 8" stroke="#78ead2" fill="none" stroke-width="2"/></g><g transform="translate(419 200)"><rect width="322" height="276" rx="14" fill="#203c5c"/>
+<text x="20" y="41" font-size="18" fill="#78ead2">02   SURICATA</text>
+<text x="20" y="89" font-size="24" fill="#eef6ff">Replay on request</text>
+<text x="20" y="135" font-size="19" fill="#b4cff3">Network: none</text>
+<text x="20" y="170" font-size="19" fill="#b4cff3">Validate rule 1000001</text>
+<text x="20" y="205" font-size="19" fill="#b4cff3">Save complete logs</text>
+<text x="20" y="243" font-size="19" fill="#ffd08a">Publish verified results</text>
+
+<path d="M326 140h44l-9 -8m9 8 -9 8" stroke="#78ead2" fill="none" stroke-width="2"/></g><g transform="translate(794 200)"><rect width="322" height="276" rx="14" fill="#203c5c"/>
+<text x="20" y="41" font-size="18" fill="#78ead2">03   DASHBOARD</text>
+<text x="20" y="89" font-size="24" fill="#eef6ff">Inspect and repeat</text>
+<text x="20" y="135" font-size="19" fill="#b4cff3">127.0.0.1:18083</text>
+<text x="20" y="170" font-size="19" fill="#b4cff3">Read verified results</text>
+<text x="20" y="205" font-size="19" fill="#b4cff3">Queue a fixed request</text>
+<text x="20" y="243" font-size="19" fill="#ffd08a">No file upload</text>
+
+</g>
+<path d="M950 478V516H580V481l-8 9m8 -9 8 9" stroke="#78ead2" stroke-width="2" fill="none"/>
+<text x="44" y="521" font-size="19" fill="#b4cff3">Shared folders carry files between containers.</text>
+
+<text x="649" y="549" font-size="18" fill="#78ead2">Repeat request</text>
+
+<rect x="44" y="575" width="1072" height="112" rx="14" fill="#18484d"/>
+<text x="68" y="619" font-size="24" fill="#78ead2">Independent check   /   Zeek 9.0.2</text>
+<text x="68" y="659" font-size="20" fill="#eef6ff">Same saved inputs in a temporary reader. The separate Zeek dashboard stays on 127.0.0.1:18082.</text>
+</svg>

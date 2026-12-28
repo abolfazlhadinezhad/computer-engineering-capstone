@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Three-tool comparison](reviews/suricata/comparison.md) proposes testing connection records first. Next, validate the benign marker rule on a fixed offline capture and an equal-length control in an isolated Suricata lab.
+[Suricata lab 01](../labs/suricata/README.md) verified the marker and control. Next, compare one alert snapshot with the final flow and Zeek byte counters on the same saved input.
 
 ## Verification
 
-Checked archived Zabbix and Zeek figures and replayed the Suricata exercises. No shared traffic benchmark or Suricata sensor run. The [Zeek dashboard](../labs/zeek/console.md) containers were absent from the active Docker context during review.
+Both local dashboards retained history after service restart. Zeek 9.0.2 read both fixtures. Suricata 8.0.2 produced one marker alert and no control alert. No live monitoring, Windows reboot or performance benchmark was tested.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

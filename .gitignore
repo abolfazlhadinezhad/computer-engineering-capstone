@@ -6,3 +6,4 @@
 
 # Private loopback capture and generated logs
 /labs/zeek/runs/
+/labs/suricata/runs/

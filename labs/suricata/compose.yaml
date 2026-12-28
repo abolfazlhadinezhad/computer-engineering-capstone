@@ -1,0 +1,49 @@
+name: capstone-suricata
+x-base: &base
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  read_only: true
+  tmpfs: [/tmp]
+  pids_limit: 64
+  init: true
+  restart: unless-stopped
+x-python: &python python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+services:
+  fixtures:
+    <<: *base
+    image: *python
+    restart: "no"
+    network_mode: none
+    cap_add: [NET_RAW]
+    command: [python, -Bu, /lab/fixtures.py]
+    volumes:
+      - ../zeek/exchange.py:/lab/exchange.py:ro
+      - ./fixtures.py:/lab/fixtures.py:ro
+      - ./runs/fixtures:/fixtures
+  suricata:
+    <<: *base
+    image: jasonish/suricata@sha256:8265743d05e225ed0a83c9223ec25fb2eeb019098e1f3d0c5d53a1db4d4d3559
+    depends_on:
+      fixtures:
+        condition: service_completed_successfully
+    user: suricata
+    network_mode: none
+    entrypoint: [python3, -Bu, /lab/worker.py]
+    volumes:
+      - ./worker.py:/lab/worker.py:ro
+      - ../../docs/reviews/suricata/marker.rules:/lab/marker.rules:ro
+      - ./runs/fixtures:/fixtures:ro
+      - ./runs/console:/data
+      - ./runs/queue:/queue
+  dashboard:
+    <<: *base
+    image: *python
+    command: [python, -Bu, /web/server.py]
+    environment:
+      LAB_PORT: "18083"
+    ports: ["127.0.0.1:18083:8080"]
+    volumes:
+      - ../zeek/web/server.py:/web/server.py:ro
+      - ./web/index.html:/web/index.html:ro
+      - ./runs/console/public:/results:ro
+      - ./runs/queue:/queue

@@ -1,10 +1,11 @@
 """Loopback-only lab viewer. Only a fixed run marker can be written."""
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
+import os
 from pathlib import Path
 import time
 
-HOST = "127.0.0.1:18082"
+HOST = "127.0.0.1:" + os.environ.get("LAB_PORT", "18082")
 ROOT = Path("/results")
 QUEUE = Path("/queue/run")
 

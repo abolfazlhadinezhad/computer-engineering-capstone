@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suricata · Offline lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f7;color:#152e43;font:16px/1.5 system-ui}main,nav{max-width:1100px;margin:auto;padding:0 24px}
+header{background:#10263b;color:white}nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{min-height:74px;padding-block:12px}
+#status{color:#8debd0}h1{font-size:34px;margin:32px 0 2px;letter-spacing:-1px}p{margin:4px 0 20px;color:#51697b}
+button,select{font:inherit;border:1px solid #c8d6df;background:white;padding:10px 15px;border-radius:8px;color:inherit;cursor:pointer}
+#run{background:#056956;color:white;border:0;font-weight:650;padding:13px 22px}button:disabled{opacity:.55;cursor:wait}
+#pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:18px;margin:18px 0}
+article,section{background:white;border:1px solid #d4dfe8;border-radius:14px;padding:22px}
+small{font-size:13px;font-weight:650;letter-spacing:1px}h2{font-size:22px;margin:10px 0}
+strong{font-size:36px;font-weight:650}em{font-style:normal;background:#ddf6ee;color:#005947;border-radius:20px;padding:4px 12px;font-size:14px}
+code{font-size:18px;color:#135780}hr{border:0;border-top:1px solid #d4dfe8;margin:16px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:440px;overflow:auto;background:#10263b;color:#e0f1fc;font:14px/1.6 monospace;padding:18px;border-radius:9px}
+summary{cursor:pointer;font-weight:600}footer{margin:18px 0 32px;color:#51697b;font-size:14px}#error{color:#a03928}
+</style>
+<header><nav><b>Suricata &nbsp; / &nbsp; Offline lab</b><span id="status">Connecting…</span></nav></header>
+<main><div class="line"><div><h1>Marker and control</h1><p>Two saved loopback exchanges · 128-byte requests · 1,024-byte replies</p></div>
+<button id="run" disabled>▶ &nbsp; Run comparison</button></div>
+<div id="error" role="alert"></div>
+<div class="line"><label for="history" id="count">Run history</label><select id="history"></select></div>
+<div id="pair"></div>
+<section><small>RULE 1000001 &nbsp; / &nbsp; REVISION 1</small><h2>Marker found</h2>
+<p>Look for lowercase “capstone” toward the server on an established connection.</p>
+<details><summary>Inspect event records</summary><pre id="raw"></pre></details></section>
+<footer>Offline replay only · No live network monitoring · <a href="http://127.0.0.1:18082/" target="_blank" rel="noopener">Open Zeek lab ↗</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+let rows=[], newest=''
+function draw(){
+ const row=rows.find(x=>x.key===el('history').value)
+ if(!row)return
+ el('pair').replaceChildren()
+ for(const [name,word,title] of [['marker','capstone','A / MARKER'],['control','notebook','B / CONTROL']]){
+  const item=row.record[name], card=document.createElement('article')
+  card.innerHTML='<div class="line"><small>'+title+'</small><em>Verified</em></div><h2><code>'+word+'</code> × 16</h2><hr><div class="line"><strong></strong><span></span></div>'
+  card.querySelector('strong').textContent=item.alerts.length+' alert'+(item.alerts.length===1?'':'s')
+  card.querySelector('span').textContent=item.packets+' packets · 1 flow'
+  el('pair').append(card)
+ }
+ el('raw').textContent=JSON.stringify(row.record,null,2)
+}
+async function refresh(){
+ try{
+  const data=await (await fetch('/results')).json()
+  el('status').textContent=(data.version||'Worker')+' · '+data.state
+  el('run').disabled=!['idle','failed'].includes(data.state)
+  el('error').textContent=data.state==='failed'?'Run failed. Check worker logs. History shows earlier verified runs.':''
+  if(data.rows[0]?.key!==newest){
+   rows=data.rows; newest=rows[0]?.key
+   el('history').replaceChildren(...rows.map((r,i)=>new Option('#'+(data.count-i)+' · '+new Date(Number(r.key)/1e6).toLocaleString(),r.key)))
+   el('count').textContent='Verified comparisons ('+data.count+')';draw()
+  }
+ }catch{el('status').textContent='Disconnected';el('run').disabled=true}
+}
+el('history').onchange=draw
+el('run').onclick=async()=>{el('run').disabled=true;try{await fetch('/run',{method:'POST',headers:{'X-Lab':'repeat'}})}finally{refresh()}}
+refresh();setInterval(refresh,2000)
+</script></html>

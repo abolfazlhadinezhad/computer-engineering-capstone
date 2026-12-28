@@ -1,12 +1,13 @@
 """One fixed loopback exchange inside a disposable, network-disabled container."""
 import socket
 import struct
+import sys
 import fcntl
 from pathlib import Path
 
 client = ("127.0.0.2", 41000)
 server = ("127.0.0.1", 18080)
-request = b"capstone" * 16
+request = (b"notebook" if sys.argv[1:] == ["--control"] else b"capstone") * 16
 reply = b"response" * 128
 if set(name for _, name in socket.if_nameindex()) != {"lo"}:
     raise RuntimeError("Run only inside the isolated lab container")

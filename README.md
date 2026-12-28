@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Suricata practical lab 01 · Isolated marker and control dashboard](labs/suricata/README.md)
+
 - [Zabbix, Zeek and Suricata · Comparing evidence for device monitoring](docs/reviews/suricata/comparison.md)
 
 - [Suricata · False alarms, missed threats and evaluation metrics](docs/reviews/suricata/metrics.md)
