@@ -86,4 +86,4 @@ Expected output is `0:00:08.207278 B to A | separate transactions | unknown / dr
 
 Traffic from B toward client A. Rule 2045001 matched. Final packet decision unknown. Avoid assigning an attacker role or counting a confirmed infection.
 
-Next, return to the [benign marker](README.md) and identify which conditions belong in the rule header and which belong in its options.
+Continue to [step 3, rule anatomy and content matching](marker.md).

@@ -1,0 +1,1 @@
+alert tcp 127.0.0.2 41000 -> 127.0.0.1 18080 (msg:"Marker found"; flow:established,to_server; content:"capstone"; sid:1000001; rev:1;)
