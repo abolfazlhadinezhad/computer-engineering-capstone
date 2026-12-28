@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="860" font-family="Segoe UI, sans-serif">
+<rect width="1160" height="860" fill="#10223b"/>
+<text x="44" y="46" font-size="17" text-anchor="start" fill="#78ead2">SURICATA  +  ZEEK     /     LAB 02B      •      ONE SAVED LOOPBACK EXCHANGE</text>
+
+<text x="44" y="103" font-size="39" text-anchor="start" fill="#eef6ff">Which bytes did each counter include?</text>
+
+<text x="44" y="149" font-size="20" text-anchor="start" fill="#b4cff3">One capture   /   Counts include both directions   /   Bars share a common byte scale</text>
+<text x="44" y="220" font-size="21" text-anchor="start" fill="#eef6ff">Application payload</text>
+<rect x="317" y="198" width="414.71999999999997" height="26" rx="5" fill="#78ead2"/><text x="1100" y="220" font-size="22" text-anchor="end" fill="#78ead2">1,152 B</text>
+<text x="44" y="290" font-size="21" text-anchor="start" fill="#eef6ff">Zeek · Internet Protocol</text>
+<rect x="317" y="268" width="607.68" height="26" rx="5" fill="#b4cff3"/><text x="1100" y="290" font-size="22" text-anchor="end" fill="#b4cff3">1,688 B</text>
+<text x="44" y="360" font-size="21" text-anchor="start" fill="#eef6ff">Suricata · final flow</text>
+<rect x="317" y="338" width="658.0799999999999" height="26" rx="5" fill="#ffd08a"/><text x="1100" y="360" font-size="22" text-anchor="end" fill="#ffd08a">1,828 B</text>
+<text x="44" y="422" font-size="21" text-anchor="start" fill="#b4cff3">1,152 payload bytes  +  536 transport and network header bytes  +  140 Ethernet header bytes</text>
+<path d="M44 460H1116" stroke="#4d6780"/><text x="44" y="517" font-size="30" text-anchor="start" fill="#eef6ff">The alert captured a running total</text>
+<text x="44" y="623" font-size="23" text-anchor="start" fill="#b4cff3">Frames 1–8</text>
+<text x="530" y="623" font-size="23" text-anchor="end" fill="#b4cff3">466</text>
+<text x="820" y="623" font-size="23" text-anchor="end" fill="#b4cff3">1,230</text>
+<text x="1105" y="623" font-size="23" text-anchor="end" fill="#b4cff3">1,696</text>
+<text x="44" y="676" font-size="23" text-anchor="start" fill="#ffd08a">Frames 9–10</text>
+<text x="530" y="676" font-size="23" text-anchor="end" fill="#ffd08a">66</text>
+<text x="820" y="676" font-size="23" text-anchor="end" fill="#ffd08a">66</text>
+<text x="1105" y="676" font-size="23" text-anchor="end" fill="#ffd08a">132</text>
+<text x="44" y="729" font-size="23" text-anchor="start" fill="#78ead2">Frames 1–10</text>
+<text x="530" y="729" font-size="23" text-anchor="end" fill="#78ead2">532</text>
+<text x="820" y="729" font-size="23" text-anchor="end" fill="#78ead2">1,296</text>
+<text x="1105" y="729" font-size="23" text-anchor="end" fill="#78ead2">1,828</text>
+<text x="44" y="577" font-size="18" text-anchor="start" fill="#b4cff3">Capture range</text>
+<text x="530" y="577" font-size="18" text-anchor="end" fill="#b4cff3">To server</text>
+<text x="820" y="577" font-size="18" text-anchor="end" fill="#b4cff3">To client</text>
+<text x="1105" y="577" font-size="18" text-anchor="end" fill="#b4cff3">Total bytes</text>
+<text x="44" y="812" font-size="21" text-anchor="start" fill="#ffd08a">Use the final flow once. Adding the alert snapshot would count the first eight frames twice.</text>
+</svg>

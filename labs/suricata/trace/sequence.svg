@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="860" font-family="Segoe UI, sans-serif">
+<rect width="1160" height="860" fill="#10223b"/>
+<text x="44" y="46" font-size="17" text-anchor="start" fill="#78ead2">SURICATA  +  ZEEK     /     LAB 02A      •      ONE SAVED LOOPBACK EXCHANGE</text>
+
+<text x="44" y="103" font-size="39" text-anchor="start" fill="#eef6ff">Ten frames from open to close</text>
+
+<text x="44" y="149" font-size="20" text-anchor="start" fill="#b4cff3">Time from the first frame in microseconds   /   Vertical spacing shows order only</text>
+<text x="45" y="211" font-size="18" text-anchor="start" fill="#b4cff3">No.</text>
+<text x="111" y="211" font-size="18" text-anchor="start" fill="#b4cff3">Time</text>
+<text x="240" y="211" font-size="20" text-anchor="middle" fill="#78ead2">Client :41000</text>
+<text x="717" y="211" font-size="20" text-anchor="middle" fill="#b4cff3">Server :18080</text>
+<text x="837" y="211" font-size="18" text-anchor="start" fill="#b4cff3">Observation</text>
+<path d="M240 225V765M717 225V765" stroke="#69849f" stroke-dasharray="6 6"/><g transform="translate(0 265)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">1</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">0</text>
+
+<path d="M240 0H717l-11 -7m11 7 -11 7" fill="none" stroke="#78ead2" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#78ead2">SYN</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#78ead2">Open</text>
+</g><g transform="translate(0 319)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2598</text>
+
+<path d="M717 0H240l11 -7m-11 7 11 7" fill="none" stroke="#b4cff3" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#b4cff3">SYN + ACK</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#b4cff3">Server replies</text>
+</g><g transform="translate(0 373)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">3</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2610</text>
+
+<path d="M240 0H717l-11 -7m11 7 -11 7" fill="none" stroke="#78ead2" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#78ead2">ACK</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#78ead2">Established</text>
+</g><g transform="translate(0 427)"><rect x="28" y="-35" width="1104" height="50" rx="8" fill="#223f5d"/>
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">4</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2618</text>
+
+<path d="M240 0H717l-11 -7m11 7 -11 7" fill="none" stroke="#78ead2" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#78ead2">PSH + ACK   /   128 bytes</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#78ead2">Marker present</text>
+</g><g transform="translate(0 481)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">5</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2625</text>
+
+<path d="M717 0H240l11 -7m-11 7 11 7" fill="none" stroke="#b4cff3" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#b4cff3">ACK</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#b4cff3">Request acknowledged</text>
+</g><g transform="translate(0 535)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">6</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2631</text>
+
+<path d="M717 0H240l11 -7m-11 7 11 7" fill="none" stroke="#b4cff3" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#b4cff3">PSH + ACK   /   1,024 bytes</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#b4cff3">Reply payload</text>
+</g><g transform="translate(0 589)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">7</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2637</text>
+
+<path d="M240 0H717l-11 -7m11 7 -11 7" fill="none" stroke="#78ead2" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#78ead2">ACK</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#78ead2">Reply acknowledged</text>
+</g><g transform="translate(0 643)"><rect x="28" y="-35" width="1104" height="50" rx="8" fill="#223f5d"/>
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">8</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2643</text>
+
+<path d="M240 0H717l-11 -7m11 7 -11 7" fill="none" stroke="#ffd08a" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#ffd08a">FIN + ACK</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#ffd08a">Alert · no payload</text>
+</g><g transform="translate(0 697)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">9</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2650</text>
+
+<path d="M717 0H240l11 -7m-11 7 11 7" fill="none" stroke="#b4cff3" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#b4cff3">FIN + ACK</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#b4cff3">Zeek duration ends</text>
+</g><g transform="translate(0 751)">
+<text x="45" y="0" font-size="20" text-anchor="start" fill="#eef6ff">10</text>
+<text x="111" y="0" font-size="20" text-anchor="start" fill="#eef6ff">2655</text>
+
+<path d="M240 0H717l-11 -7m11 7 -11 7" fill="none" stroke="#78ead2" stroke-width="2"/>
+<text x="478" y="-9" font-size="18" text-anchor="middle" fill="#78ead2">ACK</text>
+<text x="837" y="0" font-size="19" text-anchor="start" fill="#78ead2">Last frame</text>
+</g><text x="44" y="813" font-size="20" text-anchor="start" fill="#ffd08a">25 microseconds separate frames 4 and 8 in the capture. Engine processing time was not measured.</text>
+</svg>

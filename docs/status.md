@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata lab 01](../labs/suricata/README.md) verified the marker and control. Next, compare one alert snapshot with the final flow and Zeek byte counters on the same saved input.
+[Suricata lab 02](../labs/suricata/trace/README.md) reconciled one marker exchange. Proposed next step is a controlled comparison of one contiguous request with the same bytes split across segments, verifying the actual boundaries before comparing alerts.
 
 ## Verification
 
-Both local dashboards retained history after service restart. Zeek 9.0.2 read both fixtures. Suricata 8.0.2 produced one marker alert and no control alert. No live monitoring, Windows reboot or performance benchmark was tested.
+Zeek 9.0.2 and Suricata 8.0.2 agreed with independent packet counts. The marker was in frame 4 and the alert referenced frame 8. The 25 microsecond capture interval cannot establish processing latency.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

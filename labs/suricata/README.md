@@ -4,6 +4,8 @@
 
 **Brief.** Can the [teaching rule](../../docs/reviews/suricata/marker.rules) distinguish two harmless requests with the same length? Reuse the Zeek loopback generator and run the actual Suricata engine offline. Neither input represents a threat.
 
+Continue to [Lab 02, reconstructing the marker exchange frame by frame](trace/README.md).
+
 [Compose](compose.yaml) · [Generator](fixtures.py) · [Worker](worker.py) · [Dashboard](web/index.html) · [Editable architecture](topology.svg) · [Image](topology.png)
 
 ![Isolated capture generation, replay and loopback dashboard](topology.png)
