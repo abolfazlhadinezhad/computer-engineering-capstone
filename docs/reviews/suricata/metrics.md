@@ -68,4 +68,4 @@ python -B docs/reviews/suricata/metrics.py
 
 Compare both printed matrices and rates with the tables. The checks cover repeated alerts, no predicted positives, no actual positives, an empty cohort, conflicting labels and alerts outside the roster. Invalid cohorts raise a validation error. No local Suricata run or detection benchmark was performed.
 
-Next, compare the evidence available from Zabbix, Zeek and Suricata for a single device before deciding which signals to combine.
+Continue to [step 7, comparing three sources of device evidence](comparison.md).

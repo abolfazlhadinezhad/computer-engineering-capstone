@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Zabbix, Zeek and Suricata · Comparing evidence for device monitoring](docs/reviews/suricata/comparison.md)
+
 - [Suricata · False alarms, missed threats and evaluation metrics](docs/reviews/suricata/metrics.md)
 
 - [Suricata · Correlating five event records without counting bytes twice](docs/reviews/suricata/events.md)

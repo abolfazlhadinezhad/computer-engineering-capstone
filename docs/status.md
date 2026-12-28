@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata step 6](reviews/suricata/metrics.md) contrasts two synthetic detectors with equal accuracy. Next, compare what Zabbix, Zeek and Suricata can establish about one device and where independent labels remain necessary.
+[Three-tool comparison](reviews/suricata/comparison.md) proposes testing connection records first. Next, validate the benign marker rule on a fixed offline capture and an equal-length control in an isolated Suricata lab.
 
 ## Verification
 
-Synthetic counts, duplicate handling and undefined metrics checked offline. No Suricata performance was measured. The [local Zeek dashboard](../labs/zeek/console.md) remains a separate experiment.
+Checked archived Zabbix and Zeek figures and replayed the Suricata exercises. No shared traffic benchmark or Suricata sensor run. The [Zeek dashboard](../labs/zeek/console.md) containers were absent from the active Docker context during review.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="780" font-family="Segoe UI, sans-serif">
+<rect width="1160" height="780" fill="#10223b"/>
+<text x="44" y="46" font-size="17" fill="#78ead2">PRODUCT COMPARISON    /    07      •      HYPOTHETICAL DEVICE REVIEW</text>
+
+<text x="44" y="103" font-size="40" fill="#eef6ff">A workstation downloads an unexpected update</text>
+
+<text x="44" y="150" font-size="21" fill="#b4cff3">Did traffic rise? Which peer responded? Did a rule match? Each question needs different evidence.</text>
+
+<g transform="translate(44 195)"><rect width="344" height="338" rx="14" fill="#203c5c"/>
+<text x="20" y="49" font-size="31" fill="#78ead2">Zabbix</text>
+<text x="20" y="90" font-size="23" fill="#eef6ff">Interface receive rate</text>
+<text x="20" y="145" font-size="19" fill="#b4cff3">Counter samples</text>
+<text x="20" y="177" font-size="19" fill="#b4cff3">Rate history and triggers</text>
+
+<path d="M20 200H324" stroke="#527592"/>
+<text x="20" y="236" font-size="19" fill="#eef6ff">Short peaks may disappear</text>
+<text x="20" y="264" font-size="19" fill="#eef6ff">inside a long average.</text>
+<text x="20" y="309" font-size="18" fill="#ffd08a">11 local labs</text>
+</g><g transform="translate(408 195)"><rect width="344" height="338" rx="14" fill="#203c5c"/>
+<text x="20" y="49" font-size="31" fill="#78ead2">Zeek</text>
+<text x="20" y="90" font-size="23" fill="#eef6ff">Connection context</text>
+<text x="20" y="145" font-size="19" fill="#b4cff3">Packets at the sensor</text>
+<text x="20" y="177" font-size="19" fill="#b4cff3">Peer, role and payload</text>
+
+<path d="M20 200H324" stroke="#527592"/>
+<text x="20" y="236" font-size="19" fill="#eef6ff">A new address alone cannot</text>
+<text x="20" y="264" font-size="19" fill="#eef6ff">identify a new service.</text>
+<text x="20" y="309" font-size="18" fill="#ffd08a">Local loopback record</text>
+</g><g transform="translate(772 195)"><rect width="344" height="338" rx="14" fill="#203c5c"/>
+<text x="20" y="49" font-size="31" fill="#78ead2">Suricata</text>
+<text x="20" y="90" font-size="23" fill="#eef6ff">Rule evidence</text>
+<text x="20" y="145" font-size="19" fill="#b4cff3">Packets and loaded rules</text>
+<text x="20" y="177" font-size="19" fill="#b4cff3">Flow and alert records</text>
+
+<path d="M20 200H324" stroke="#527592"/>
+<text x="20" y="236" font-size="19" fill="#eef6ff">A rule hit alone cannot</text>
+<text x="20" y="264" font-size="19" fill="#eef6ff">prove a compromise.</text>
+<text x="20" y="309" font-size="18" fill="#ffd08a">Published data + model</text>
+</g>
+<path d="M216 533V573H944V533M580 533V600" stroke="#78ead2" stroke-width="2" fill="none"/>
+<rect x="44" y="600" width="1072" height="92" rx="14" fill="#18484d"/>
+<text x="68" y="639" font-size="24" fill="#78ead2">Before combining observations</text>
+<text x="68" y="673" font-size="20" fill="#eef6ff">Check device ownership at that time, clock alignment, sensor coverage, direction and byte units.</text>
+
+<text x="44" y="742" font-size="20" fill="#b4cff3">Independent check: a maintenance record can confirm an expected update. The three feeds alone cannot.</text>
+</svg>
