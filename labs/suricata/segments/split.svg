@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="790" font-family="Segoe UI, sans-serif">
+<rect width="1160" height="790" fill="#10223b"/>
+<text x="44" y="46" font-size="17" fill="#78ead2">SURICATA  +  ZEEK     /     LAB 03      •      TWO VERIFIED RUNS</text>
+
+<text x="44" y="104" font-size="41" fill="#eef6ff">One word across two TCP segments</text>
+
+<text x="44" y="148" font-size="21" fill="#b4cff3">Same 128-byte request in both cases. The first eight bytes are shown individually.</text>
+
+<g transform="translate(0 205)">
+<text x="44" y="55" font-size="24" fill="#eef6ff">A   /   Single</text>
+<text x="270" y="0" font-size="19" fill="#78ead2">Frame 4   ·   128 bytes</text>
+
+<g transform="translate(270 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">c</text>
+</g><g transform="translate(345 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">a</text>
+</g><g transform="translate(420 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">p</text>
+</g><g transform="translate(495 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">s</text>
+</g><g transform="translate(570 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">t</text>
+</g><g transform="translate(645 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">o</text>
+</g><g transform="translate(720 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">n</text>
+</g><g transform="translate(795 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">e</text>
+</g>
+<text x="900" y="59" font-size="21" fill="#eef6ff">+ 120 periods</text>
+
+<text x="270" y="118" font-size="20" fill="#b4cff3">Complete word in one segment. One alert at frame 8.</text>
+</g><g transform="translate(0 366)">
+<text x="44" y="55" font-size="24" fill="#eef6ff">B   /   Split</text>
+<text x="270" y="0" font-size="19" fill="#78ead2">Frame 4   ·   3 bytes</text>
+<text x="514" y="0" font-size="19" fill="#ffd08a">Frame 6   ·   125 bytes</text>
+
+<g transform="translate(270 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">c</text>
+</g><g transform="translate(345 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">a</text>
+</g><g transform="translate(420 20)"><rect width="68" height="62" rx="8" fill="#78ead2"/><text x="25" y="41" font-size="30" fill="#10223b">p</text>
+</g><g transform="translate(514 20)"><rect width="68" height="62" rx="8" fill="#ffd08a"/><text x="25" y="41" font-size="30" fill="#10223b">s</text>
+</g><g transform="translate(589 20)"><rect width="68" height="62" rx="8" fill="#ffd08a"/><text x="25" y="41" font-size="30" fill="#10223b">t</text>
+</g><g transform="translate(664 20)"><rect width="68" height="62" rx="8" fill="#ffd08a"/><text x="25" y="41" font-size="30" fill="#10223b">o</text>
+</g><g transform="translate(739 20)"><rect width="68" height="62" rx="8" fill="#ffd08a"/><text x="25" y="41" font-size="30" fill="#10223b">n</text>
+</g><g transform="translate(814 20)"><rect width="68" height="62" rx="8" fill="#ffd08a"/><text x="25" y="41" font-size="30" fill="#10223b">e</text>
+</g>
+<text x="900" y="59" font-size="21" fill="#eef6ff">+ 120 periods</text>
+
+<text x="270" y="118" font-size="20" fill="#b4cff3">No single segment contains the word. One alert at frame 10.</text>
+</g>
+<path d="M44 526H1116" stroke="#4d6780"/>
+<text x="44" y="578" font-size="29" fill="#eef6ff">Same application data, different capture sizes</text>
+
+<g transform="translate(44 615)"><text x="0" y="22" font-size="20" fill="#eef6ff">10 frames</text>
+<rect x="160" width="710" height="26" fill="#406a90" rx="4"/><text x="945" y="22" font-size="21" fill="#b4cff3">1828 bytes</text>
+</g><g transform="translate(44 672)"><text x="0" y="22" font-size="20" fill="#eef6ff">12 frames</text>
+<rect x="160" width="710" height="26" fill="#406a90" rx="4"/><rect x="870" width="51" height="26" fill="#ffd08a"/><text x="945" y="22" font-size="21" fill="#ffd08a">1960 bytes</text>
+</g>
+<text x="44" y="750" font-size="21" fill="#ffd08a">132 additional bytes in this capture: one extra set of headers and one acknowledgement.</text>
+</svg>

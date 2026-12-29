@@ -8,6 +8,8 @@ from pathlib import Path
 client = ("127.0.0.2", 41000)
 server = ("127.0.0.1", 18080)
 request = (b"notebook" if sys.argv[1:] == ["--control"] else b"capstone") * 16
+if sys.argv[1:] in (["--single-marker"], ["--split-marker"]):
+    request = b"capstone" + b"." * 120
 reply = b"response" * 128
 if set(name for _, name in socket.if_nameindex()) != {"lo"}:
     raise RuntimeError("Run only inside the isolated lab container")
@@ -27,8 +29,11 @@ with socket.socket(socket.AF_PACKET, socket.SOCK_RAW, socket.htons(0x0800)) as c
         peer, address = listener.accept()
         with peer:
             peer.settimeout(3)
-            sender.sendall(request)
-            data = peer.recv(len(request), socket.MSG_WAITALL)
+            parts = (request[:3], request[3:]) if sys.argv[1:] == ["--split-marker"] else (request,)
+            data = b""
+            for part in parts:
+                sender.sendall(part)
+                data += peer.recv(len(part), socket.MSG_WAITALL)
             assert address == client and data == request
             peer.sendall(reply)
             result = sender.recv(len(reply), socket.MSG_WAITALL)

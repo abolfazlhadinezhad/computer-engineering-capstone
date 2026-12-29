@@ -13,10 +13,10 @@ ZEEK = "zeek/zeek@sha256:3e411089767bdcb3c5e6c07c1326d8bbad95a7a5515c7fc345ca483
 SURICATA = "jasonish/suricata@sha256:8265743d05e225ed0a83c9223ec25fb2eeb019098e1f3d0c5d53a1db4d4d3559"
 
 
-def replay(image, command):
+def replay(image, command, capture=CAPTURE):
     args = ["docker", "run", "--rm", "--network", "none", "--cap-drop", "ALL",
             "--security-opt", "no-new-privileges", "--read-only", "--tmpfs", "/tmp",
-            "-w", "/tmp", "--mount", f"type=bind,source={CAPTURE},target=/in.pcap,readonly"]
+            "-w", "/tmp", "--mount", f"type=bind,source={capture},target=/in.pcap,readonly"]
     if image == SURICATA:
         args += ["--user", "suricata", "--mount",
                  f"type=bind,source={RULE},target=/marker.rules,readonly"]
@@ -57,7 +57,7 @@ def read_fixture(raw):
             assert reply == next_seq[peer], "unexpected acknowledgement"
         next_seq[side] += len(payload) + bool(flags & 2) + bool(flags & 1)
         frames.append(dict(time=sec * 1000000 + usec, side=side, seq=relative, ack=reply,
-                           flags=flags, payload=len(payload), ip=len(ip), frame=length,
+                           flags=flags, payload=len(payload), data=payload, ip=len(ip), frame=length,
                            marker=side == "C" and payload == b"capstone" * 16,
                            response=side == "S" and payload == b"response" * 128))
     assert next_seq == {"C": 130, "S": 1026}

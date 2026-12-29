@@ -1,5 +1,7 @@
 # Lab 02 | One connection, three views
 
+Continue to [Lab 03, one marker across two segments](../segments/README.md).
+
 28 December 2026 · Based on [Lab 01](../README.md) at cc16588 · [Executable checks](check.py)
 
 **Brief.** Where are the marker bytes, which packet does the sensor associate with its alert, and how much traffic had passed by then? Read the same saved input independently with Python, Zeek 9.0.2 and Suricata 8.0.2.

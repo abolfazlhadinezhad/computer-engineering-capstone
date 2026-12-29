@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Suricata practical lab 03 · One marker across two verified segments](labs/suricata/segments/README.md)
+
 - [Suricata practical lab 02 · One exchange across Zeek, Suricata and ten captured frames](labs/suricata/trace/README.md)
 
 - [Suricata practical lab 01 · Isolated marker and control dashboard](labs/suricata/README.md)

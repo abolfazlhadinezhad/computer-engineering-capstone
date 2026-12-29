@@ -25,10 +25,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata lab 02](../labs/suricata/trace/README.md) reconciled one marker exchange. Proposed next step is a controlled comparison of one contiguous request with the same bytes split across segments, verifying the actual boundaries before comparing alerts.
+[Suricata lab 03](../labs/suricata/segments/README.md) verified a marker across two segments. Proposed next step is an equal-length split control without the marker to check for unexpected alerts under the same layout.
 
 ## Verification
 
-Zeek 9.0.2 and Suricata 8.0.2 agreed with independent packet counts. The marker was in frame 4 and the alert referenced frame 8. The 25 microsecond capture interval cannot establish processing latency.
+Two trials observed 128 versus 3 + 125 request bytes and one alert per case. The split exchange added 132 captured bytes. Lab 02 still passed. No live traffic or performance benchmark was used.
 
 Explain abbreviations on first use and give the documented meaning of status codes.
