@@ -13,7 +13,8 @@ The student selected **Intelligent Network Behavior Monitoring & Anomaly Detecti
 
 ## Product direction
 
-- Build and deploy a software product focused on networks and defensive security. Web and mobile delivery are options. The client mix is open.
+- Priority order confirmed on 29 December 2026: network security first, followed by networking, software engineering and artificial intelligence. Evaluate features by how they help detect, investigate or explain potential threats. Web and mobile delivery remain options.
+- Study [Suricata](https://docs.suricata.io/en/suricata-8.0.2/what-is-suricata.html) in depth as a candidate security sensor. The [local lab dashboard](../labs/suricata/README.md) runs fixed experiments. [EveBox](https://evebox.org/) is a separate candidate for reviewing alerts. No production tool has been selected.
 - Integrate programming, software design, databases and testing with networking, operating systems and secure computing.
 - Learn typical behavior for each device over time alongside network management and monitoring. Consider automata only where useful. Hardware is optional.
 
