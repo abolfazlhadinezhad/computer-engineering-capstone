@@ -55,4 +55,4 @@ Archiving changes the review queue. It does not block traffic, change the rule o
 
 Store detection evidence, queue state and analyst disposition separately. Retain who reviewed the case, when, the supporting records and the reason. A correct literal match on a benign fixture cannot establish how a threat classifier performs. This is one retrospective case with known provenance. No live incidents, accuracy estimate or user study were involved.
 
-Next, test the missing equal-length split control from [Lab 03](../segments/README.md).
+Continue to [Lab 06, the four-case marker and control comparison](../controls/README.md).

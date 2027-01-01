@@ -15,29 +15,31 @@ PYTHON = "python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630
 REQUEST = b"capstone" + b"." * 120
 
 
-def measure(root, case):
+def measure(root, case, sample="marker"):
+    assert case in ("single", "split") and sample in ("marker", "control")
+    request = REQUEST if sample == "marker" else b"notebook" + b"." * 120
     work = root / case
-    work.mkdir()
+    work.mkdir(parents=True)
     generator = LAB.parent / "zeek/exchange.py"
     subprocess.run(["docker", "run", "--rm", "--network", "none", "--read-only",
                     "--cap-drop", "ALL", "--cap-add", "NET_RAW", "--security-opt",
                     "no-new-privileges", "--mount", f"type=bind,source={generator},target=/lab.py,readonly",
                     "--mount", f"type=bind,source={work},target=/out", "-w", "/out",
-                    PYTHON, "python", "-B", "/lab.py", f"--{case}-marker"],
+                    PYTHON, "python", "-B", "/lab.py", f"--{case}-{sample}"],
                    check=True, timeout=60)
     capture = work / "local.pcap"
     raw = capture.read_bytes()
     frames = read_fixture(raw)
     parts = [(i, f) for i, f in enumerate(frames, 1) if f["side"] == "C" and f["payload"]]
     chunks = [f["data"] for _, f in parts]
-    assert b"".join(chunks) == REQUEST
-    assert chunks == ([REQUEST] if case == "single" else [REQUEST[:3], REQUEST[3:]])
-    assert any(b"capstone" in c for c in chunks) == (case == "single")
+    assert b"".join(chunks) == request
+    assert chunks == ([request] if case == "single" else [request[:3], request[3:]])
+    assert any(b"capstone" in c for c in chunks) == (case == "single" and sample == "marker")
     window = []
     for _, frame in parts:
         offset = frame["seq"] - 1
         window.append((offset, frame["data"][:8 - offset]))
-    assert inspect_range(window) == "match"
+    assert inspect_range(window) == ("match" if sample == "marker" else "different")
     assert b"".join(f["data"] for f in frames if f["side"] == "S") == b"response" * 128
     z, = replay(ZEEK, "zeek -C -r /in.pcap LogAscii::use_json=T && cat conn.log", capture)
     rows = replay(SURICATA, "suricata -c /etc/suricata/suricata.yaml -S /marker.rules "
@@ -47,6 +49,7 @@ def measure(root, case):
     assert (z["orig_bytes"], z["resp_bytes"], z["missed_bytes"], z["conn_state"]) == (128, 1024, 0, "SF")
     flow, = [r for r in rows if r["event_type"] == "flow"]
     alerts = [r for r in rows if r["event_type"] == "alert"]
+    assert flow["flow"]["alerted"] == bool(alerts), "Incomplete or inconsistent event output"
     for row in alerts:
         assert row["flow_id"] == flow["flow_id"]
         assert (row["alert"]["signature_id"], row["alert"]["rev"]) == (1000001, 1)

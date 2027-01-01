@@ -1,0 +1,81 @@
+{
+  "rows": [
+    {
+      "sample": "control",
+      "case": "single",
+      "data_frames": [
+        4
+      ],
+      "chunks": [
+        128
+      ],
+      "packets": 10,
+      "ip": 1688,
+      "captured": 1828,
+      "alerts": []
+    },
+    {
+      "sample": "control",
+      "case": "split",
+      "data_frames": [
+        4,
+        6
+      ],
+      "chunks": [
+        3,
+        125
+      ],
+      "packets": 12,
+      "ip": 1792,
+      "captured": 1960,
+      "alerts": []
+    },
+    {
+      "sample": "marker",
+      "case": "single",
+      "data_frames": [
+        4
+      ],
+      "chunks": [
+        128
+      ],
+      "packets": 10,
+      "ip": 1688,
+      "captured": 1828,
+      "alerts": [
+        8
+      ]
+    },
+    {
+      "sample": "marker",
+      "case": "split",
+      "data_frames": [
+        4,
+        6
+      ],
+      "chunks": [
+        3,
+        125
+      ],
+      "packets": 12,
+      "ip": 1792,
+      "captured": 1960,
+      "alerts": [
+        10
+      ]
+    }
+  ],
+  "counts": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2
+  },
+  "rates": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "F1": 1.0,
+    "false positive rate": 0.0
+  }
+}

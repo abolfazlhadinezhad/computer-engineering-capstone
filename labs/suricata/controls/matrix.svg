@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="845" font-family="Segoe UI, sans-serif">
+<rect width="1160" height="845" fill="#10223b"/>
+<text x="44" y="46" font-size="17" fill="#78ead2">SURICATA    /    LAB 06      •      FOUR LABELED FLOWS PER TRIAL</text>
+
+<text x="44" y="103" font-size="40" fill="#f0f6ff">Does the alert follow the word or the layout?</text>
+
+<text x="44" y="149" font-size="21" fill="#b4cff3">Same endpoints and 128-byte requests. Each word is followed by 120 periods.</text>
+
+<text x="44" y="215" font-size="17" fill="#b4cff3">REQUEST</text>
+<text x="305" y="215" font-size="17" fill="#b4cff3">ONE SEGMENT   /   128 BYTES</text>
+<text x="730" y="215" font-size="17" fill="#b4cff3">TWO SEGMENTS   /   3 + 125 BYTES</text>
+
+<g transform="translate(0 235)">
+<text x="44" y="50" font-size="28" fill="#f0f6ff">capstone</text>
+<text x="44" y="87" font-size="19" fill="#b4cff3">Marker present</text>
+
+<g transform="translate(285 0)"><rect width="405" height="134" rx="12" fill="#203c5c"/>
+<rect x="20" y="19" width="359" height="45" rx="7" fill="#112940"/>
+<text x="36" y="49" font-size="21" fill="#78ead2">capstone + padding</text>
+
+<text x="23" y="106" font-size="21" fill="#78ead2">Alert at frame 8   /   true positive</text>
+</g><g transform="translate(710 0)"><rect width="405" height="134" rx="12" fill="#203c5c"/>
+<rect x="20" y="19" width="87" height="45" rx="7" fill="#112940"/>
+<text x="36" y="49" font-size="21" fill="#78ead2">cap</text>
+<rect x="119" y="19" width="260" height="45" rx="7" fill="#112940"/>
+<text x="135" y="49" font-size="21" fill="#78ead2">stone + padding</text>
+
+<text x="23" y="106" font-size="21" fill="#78ead2">Alert at frame 10   /   true positive</text>
+</g></g><g transform="translate(0 385)">
+<text x="44" y="50" font-size="28" fill="#f0f6ff">notebook</text>
+<text x="44" y="87" font-size="19" fill="#b4cff3">Marker absent</text>
+
+<g transform="translate(285 0)"><rect width="405" height="134" rx="12" fill="#203c5c"/>
+<rect x="20" y="19" width="359" height="45" rx="7" fill="#112940"/>
+<text x="36" y="49" font-size="21" fill="#b4cff3">notebook + padding</text>
+
+<text x="23" y="106" font-size="21" fill="#78ead2">No alert   /   true negative</text>
+</g><g transform="translate(710 0)"><rect width="405" height="134" rx="12" fill="#203c5c"/>
+<rect x="20" y="19" width="87" height="45" rx="7" fill="#112940"/>
+<text x="36" y="49" font-size="21" fill="#b4cff3">not</text>
+<rect x="119" y="19" width="260" height="45" rx="7" fill="#112940"/>
+<text x="135" y="49" font-size="21" fill="#b4cff3">ebook + padding</text>
+
+<text x="23" y="106" font-size="21" fill="#78ead2">No alert   /   true negative</text>
+</g></g>
+<path d="M44 557H1116" stroke="#486485"/>
+<text x="44" y="607" font-size="28" fill="#f0f6ff">Confusion matrix</text>
+<text x="44" y="649" font-size="20" fill="#b4cff3">One decision per flow.</text>
+<text x="44" y="686" font-size="20" fill="#b4cff3">The repeat is a consistency check.</text>
+
+<text x="782" y="603" font-size="19" fill="#b4cff3">Alert</text>
+<text x="974" y="603" font-size="19" fill="#b4cff3">No alert</text>
+
+<g transform="translate(0 619)"><text x="510" y="34" font-size="20" fill="#f0f6ff">Present</text>
+<rect x="700" width="200" height="50" rx="7" fill="#18484d"/><text x="793" y="34" font-size="24" fill="#78ead2">2</text>
+<rect x="912" width="200" height="50" rx="7" fill="#203c5c"/><text x="1005" y="34" font-size="24" fill="#b4cff3">0</text>
+</g><g transform="translate(0 679)"><text x="510" y="34" font-size="20" fill="#f0f6ff">Absent</text>
+<rect x="700" width="200" height="50" rx="7" fill="#203c5c"/><text x="793" y="34" font-size="24" fill="#b4cff3">0</text>
+<rect x="912" width="200" height="50" rx="7" fill="#18484d"/><text x="1005" y="34" font-size="24" fill="#78ead2">2</text>
+</g>
+<text x="44" y="798" font-size="23" fill="#ffd08a">All four flows were benign. The labels describe marker presence only.</text>
+</svg>

@@ -6,6 +6,8 @@
 
 ## Project records
 
+- [Suricata practical lab 06 · Four controlled flows and a marker confusion matrix](labs/suricata/controls/README.md)
+
 - [Suricata practical lab 05 · Triage and archive an expected marker alert in EveBox](labs/suricata/triage/README.md)
 
 - [Suricata practical lab 04 · Review a verified alert and two flows in EveBox](labs/suricata/evebox/README.md)

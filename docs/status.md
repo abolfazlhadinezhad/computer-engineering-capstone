@@ -26,10 +26,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata lab 05](../labs/suricata/triage/README.md) documented a benign marker decision. Next, add the equal-length split negative control to the Lab 03 comparison.
+[Suricata lab 06](../labs/suricata/controls/README.md) completed the four-case marker check. Next, document how to inventory the active local rule, verify its revision and confirm it loads before comparing rule changes.
 
 ## Verification
 
-Verified both original captures against the snapshot. EveBox retained escalation, the note, de-escalation and archive history after restart. Use Alerts with All selected. This exercise did not evaluate real threats.
+Two fresh trials agreed on two marker hits and two silent controls per trial. All four flows were benign. Labs 03 and 05 checks still pass. The EveBox snapshot is unchanged.
 
 Explain abbreviations on first use and give the documented meaning of status codes.
