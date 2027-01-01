@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="1100" height="520" fill="#10223b"/>
+<g font-family="Arial" font-size="21" fill="#eff6ff">
+<text x="46" y="49" fill="#78ead2" letter-spacing="3">SURICATA   /   LAB 08     •     ONE BENIGN MARKER</text>
+<text x="46" y="105" font-weight="bold" font-size="40">What changed the severity?</text>
+<g transform="translate(46 148)">
+<rect width="307" height="235" rx="16" fill="#203d60"/>
+<text x="22" y="38" fill="#b4cff3">REVISION 1</text>
+<text x="22" y="82" font-size="26" font-weight="bold">Original rule</text>
+<text x="22" y="128">Empty category</text>
+<text x="22" y="195" font-size="34" fill="#78ead2">Severity 3</text>
+<path d="M313 118h19m-8-8 8 8-8 8" stroke="#78ead2" stroke-width="3" fill="none"/></g><g transform="translate(392 148)">
+<rect width="307" height="235" rx="16" fill="#203d60"/>
+<text x="22" y="38" fill="#b4cff3">REVISION 3</text>
+<text x="22" y="82" font-size="26" font-weight="bold">Add classification</text>
+<text x="22" y="128">Misc activity</text>
+<text x="22" y="195" font-size="34" fill="#78ead2">Severity 3</text>
+<path d="M313 118h19m-8-8 8 8-8 8" stroke="#78ead2" stroke-width="3" fill="none"/></g><g transform="translate(738 148)">
+<rect width="307" height="235" rx="16" fill="#203d60"/>
+<text x="22" y="38" fill="#b4cff3">REVISION 4</text>
+<text x="22" y="82" font-size="26" font-weight="bold">Set priority to 1</text>
+<text x="22" y="128">Misc activity</text>
+<text x="22" y="195" font-size="34" fill="#ffd08a">Severity 1</text>
+</g>
+<text x="46" y="437" font-weight="bold">Every revision</text><text x="230" y="437">1 marker alert   /   0 control alerts   /   2 flows</text>
+<text x="46" y="483" fill="#b4cff3">The rule changed the label and urgency. The authorized exchange stayed the same.</text>
+</g></svg>

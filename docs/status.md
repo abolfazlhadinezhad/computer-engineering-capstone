@@ -26,10 +26,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata lab 07](../labs/suricata/revisions/README.md) traced two rule revisions. Next, examine how alert classification and severity affect review of the same benign marker.
+[Suricata lab 08](../labs/suricata/severity/README.md) traced severity to rule priority. Next, measure how repeated benign marker alerts are grouped in EveBox.
 
 ## Verification
 
-Two runs rejected the malformed rule before replay. Each valid revision loaded alone, alerted once on the marker and stayed silent on the control. The persistent rule and EveBox snapshot remain unchanged. Threat accuracy is untested.
+Two runs agreed on severity 3, 3 and 1. Each revision alerted once on the marker and stayed silent on the control. A temporary EveBox viewer confirmed revision 4 and severity 1. No threat accuracy or queue ordering was measured.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

@@ -1,0 +1,26 @@
+[
+  {
+    "revision": 1,
+    "options": "",
+    "control": 0,
+    "marker": 1,
+    "category": "",
+    "severity": 3
+  },
+  {
+    "revision": 3,
+    "options": "classtype:misc-activity;",
+    "control": 0,
+    "marker": 1,
+    "category": "Misc activity",
+    "severity": 3
+  },
+  {
+    "revision": 4,
+    "options": "classtype:misc-activity; priority:1;",
+    "control": 0,
+    "marker": 1,
+    "category": "Misc activity",
+    "severity": 1
+  }
+]
