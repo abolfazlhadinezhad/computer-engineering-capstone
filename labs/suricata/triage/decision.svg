@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="610" font-family="Segoe UI, sans-serif">
+<rect width="1120" height="610" fill="#10223b"/>
+<text x="44" y="46" font-size="17" fill="#78ead2">EVEBOX    /    LAB 05      •      ALERT TRIAGE</text>
+
+<text x="44" y="104" font-size="39" fill="#f0f6ff">A correct match on benign traffic</text>
+
+<text x="44" y="148" font-size="20" fill="#b4cff3">Same endpoints, ten frames and 1,828 bytes in each flow. Which one triggered the rule?</text>
+
+<g transform="translate(44 187)"><rect width="494" height="146" rx="14" fill="#203c5c"/>
+<text x="23" y="43" font-size="25" fill="#f0f6ff">Marker   /   capstone × 16</text>
+<text x="23" y="84" font-size="20" fill="#b4cff3">Flow 1209898741927049</text>
+<text x="23" y="121" font-size="20" fill="#78ead2">One alert   /   Rule 1000001, revision 1</text>
+</g><g transform="translate(582 187)"><rect width="494" height="146" rx="14" fill="#203c5c"/>
+<text x="23" y="43" font-size="25" fill="#f0f6ff">Control   /   notebook × 16</text>
+<text x="23" y="84" font-size="20" fill="#b4cff3">Flow 1213871041117424</text>
+<text x="23" y="121" font-size="20" fill="#78ead2">No alert in the snapshot</text>
+</g>
+<path d="M291 333V365H829V333M560 365V397" stroke="#78ead2" stroke-width="2" fill="none"/>
+<rect x="44" y="397" width="1032" height="106" rx="14" fill="#18484d"/>
+<text x="68" y="439" font-size="25" fill="#78ead2">Decision   /   Expected lab activity</text>
+
+<text x="68" y="478" font-size="21" fill="#f0f6ff">Capture bytes confirm the test word. The authorized generator explains why it was present.</text>
+
+<text x="44" y="558" font-size="21" fill="#ffd08a">Escalated    →    Comment saved    →    De-escalated    →    Archived and retained in Alerts</text>
+
+</svg>

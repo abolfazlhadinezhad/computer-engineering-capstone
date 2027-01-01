@@ -26,10 +26,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata lab 04](../labs/suricata/evebox/README.md) added EveBox for a fixed Lab 01 snapshot. Next, review the marker against its control in EveBox and document a triage decision. The split negative control from Lab 03 remains pending.
+[Suricata lab 05](../labs/suricata/triage/README.md) documented a benign marker decision. Next, add the equal-length split negative control to the Lab 03 comparison.
 
 ## Verification
 
-EveBox 0.32.0 retained one alert across restart. Use All in the Inbox time filter. Two flows and one alert were visible in Events. No continuous ingestion or production deployment was tested.
+Verified both original captures against the snapshot. EveBox retained escalation, the note, de-escalation and archive history after restart. Use Alerts with All selected. This exercise did not evaluate real threats.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

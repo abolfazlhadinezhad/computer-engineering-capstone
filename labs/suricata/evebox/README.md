@@ -1,5 +1,7 @@
 # Lab 04 | Review a Suricata alert in EveBox
 
+**After [Lab 05](../triage/README.md)** the reviewed occurrence is archived. Use Alerts with the All time range to find it. The Inbox screenshot below records the initial state.
+
 1 January 2027 · Based on 2ebdb66 · [Previous lab](../segments/README.md) · [Source experiment](../README.md)
 
 **Brief.** Can a reviewer open one verified marker alert, find its flow and distinguish it from the equal-length control after a restart? This step uses the original Lab 01 pair. Lab 03 captured a different experiment with two positive cases.
