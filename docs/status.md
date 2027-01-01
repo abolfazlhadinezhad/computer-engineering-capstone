@@ -26,10 +26,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata lab 03](../labs/suricata/segments/README.md) verified a marker across two segments. Proposed next step is an equal-length split control without the marker to check for unexpected alerts under the same layout.
+[Suricata lab 04](../labs/suricata/evebox/README.md) added EveBox for a fixed Lab 01 snapshot. Next, review the marker against its control in EveBox and document a triage decision. The split negative control from Lab 03 remains pending.
 
 ## Verification
 
-Two trials observed 128 versus 3 + 125 request bytes and one alert per case. The split exchange added 132 captured bytes. Lab 02 still passed. No live traffic or performance benchmark was used.
+EveBox 0.32.0 retained one alert across restart. Use All in the Inbox time filter. Two flows and one alert were visible in Events. No continuous ingestion or production deployment was tested.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

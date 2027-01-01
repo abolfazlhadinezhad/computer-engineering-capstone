@@ -9,6 +9,29 @@ x-base: &base
   restart: unless-stopped
 x-python: &python python@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 services:
+  snapshot:
+    <<: *base
+    image: *python
+    network_mode: none
+    restart: "no"
+    depends_on: [suricata]
+    command: [python, -Bu, /prepare.py]
+    volumes:
+      - ./evebox/prepare.py:/prepare.py:ro
+      - ./runs/console:/console:ro
+      - ./runs/evebox/input:/export
+  evebox:
+    <<: *base
+    image: jasonish/evebox@sha256:bacf74f570fc89c6c697886b84120dea0bf6cd41d5fe2c266b74a96d4e2acdf7
+    depends_on:
+      snapshot:
+        condition: service_completed_successfully
+    command: ["evebox", "server", "--sqlite", "--disable-retention", "--data-directory", "/data", "--host", "0.0.0.0", "--input", "/input/eve.json"]
+    ports: ["127.0.0.1:18084:5636"]
+    networks: [viewer]
+    volumes:
+      - ./runs/evebox/input:/input:ro
+      - evebox-data:/data
   fixtures:
     <<: *base
     image: *python
@@ -47,3 +70,8 @@ services:
       - ./web/index.html:/web/index.html:ro
       - ./runs/console/public:/results:ro
       - ./runs/queue:/queue
+networks:
+  viewer:
+    driver: bridge
+volumes:
+  evebox-data:
