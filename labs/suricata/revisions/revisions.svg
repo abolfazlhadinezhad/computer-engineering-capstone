@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="1100" height="560" fill="#10223b"/>
+<g font-family="Arial" fill="#eef6ff" font-size="21">
+<text x="48" y="54" fill="#78ead2" letter-spacing="3">SURICATA  /  LAB 07     •     SIGNATURE 1000001</text>
+<text x="48" y="111" font-size="40" font-weight="bold">Which revision produced the alert?</text>
+<path d="M230 302H310V217H365M310 302V387H365" fill="none" stroke="#78ead2" stroke-width="4"/>
+<path d="M365 207l15 10-15 10M365 377l15 10-15 10" fill="#78ead2"/>
+<rect x="44" y="233" width="218" height="138" rx="16" fill="#284669"/>
+<text x="68" y="272" font-weight="bold">Load test</text><text x="68" y="309">One rule only</text><text x="68" y="342">Zero failures</text>
+<g transform="translate(380 148)">
+<rect width="675" height="140" rx="16" fill="#1b3656"/>
+<text x="28" y="44" fill="#b4cff3">REVISION 1</text>
+<text x="28" y="98" font-size="26">Marker found</text>
+<text x="335" y="44">Marker</text><text x="504" y="44">Control</text>
+<text x="335" y="98" fill="#78ead2" font-size="27">1 alert</text><text x="504" y="98" font-size="27">0 alerts</text></g><g transform="translate(380 318)">
+<rect width="675" height="140" rx="16" fill="#1b3656"/>
+<text x="28" y="44" fill="#b4cff3">REVISION 2</text>
+<text x="28" y="98" font-size="26">Lab marker found</text>
+<text x="335" y="44">Marker</text><text x="504" y="44">Control</text>
+<text x="335" y="98" fill="#78ead2" font-size="27">1 alert</text><text x="504" y="98" font-size="27">0 alerts</text></g>
+<path d="M153 371V485" stroke="#ffd08a" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="48" y="519" fill="#ffd08a">Invalid keyword</text><text x="270" y="519">Exit 1   /   Replay skipped</text>
+<text x="723" y="519" fill="#b4cff3">4 benign flows observed</text>
+</g></svg>

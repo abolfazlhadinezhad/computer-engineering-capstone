@@ -26,10 +26,10 @@ For local functional tests, replay synthetic connection summaries from several s
 
 ## Next step
 
-[Suricata lab 06](../labs/suricata/controls/README.md) completed the four-case marker check. Next, document how to inventory the active local rule, verify its revision and confirm it loads before comparing rule changes.
+[Suricata lab 07](../labs/suricata/revisions/README.md) traced two rule revisions. Next, examine how alert classification and severity affect review of the same benign marker.
 
 ## Verification
 
-Two fresh trials agreed on two marker hits and two silent controls per trial. All four flows were benign. Labs 03 and 05 checks still pass. The EveBox snapshot is unchanged.
+Two runs rejected the malformed rule before replay. Each valid revision loaded alone, alerted once on the marker and stayed silent on the control. The persistent rule and EveBox snapshot remain unchanged. Threat accuracy is untested.
 
 Explain abbreviations on first use and give the documented meaning of status codes.

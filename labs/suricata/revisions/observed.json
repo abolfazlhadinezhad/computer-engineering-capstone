@@ -1,0 +1,31 @@
+{
+  "invalid_rule_exit": 1,
+  "revisions": [
+    {
+      "revision": 1,
+      "loaded": 1,
+      "sha256": "25f844e54d2185358597da88b90ae01292ec675578f1ad51bf5ff485699ac813",
+      "marker": [
+        [
+          1000001,
+          1,
+          "Marker found"
+        ]
+      ],
+      "control": []
+    },
+    {
+      "revision": 2,
+      "loaded": 1,
+      "sha256": "a7fc1fb2692caa5d78a6c0845fa28994b1b9553fa3b904f4309db146525ce2ef",
+      "marker": [
+        [
+          1000001,
+          2,
+          "Lab marker found"
+        ]
+      ],
+      "control": []
+    }
+  ]
+}
